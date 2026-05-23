@@ -1,0 +1,96 @@
+{
+    "_comment": "alpha_offset > 0 = stronger attack, beta_offset < 0 = stronger defense",
+
+    "Canada": {
+        "alpha_offset": -0.15,
+        "beta_offset": 0.15,
+        "_reason": "Host nation boost offset by weak squad (€5M avg). Recalibrated win streak."
+    },
+    "Ecuador": {
+        "alpha_offset": -0.15,
+        "beta_offset": 0.15,
+        "_reason": "17-match unbeaten streak inflated DC params. Squad value (€11M) does NOT justify top-10 ranking."
+    },
+
+    "Argentina": {
+        "alpha_offset": 0.08,
+        "beta_offset": -0.08,
+        "_reason": "Superstar boost (Messi last WC) + squad value rank #7 (€30.7M avg) matches model rank #2. Slight extra boost."
+    },
+    "Portugal": {
+        "alpha_offset": 0.08,
+        "beta_offset": -0.08,
+        "_reason": "Superstar boost (Ronaldo last WC) + squad value rank #5 (€35.8M avg). Model rank #7 slightly undervalues."
+    },
+    "Brazil": {
+        "alpha_offset": 0.08,
+        "beta_offset": -0.08,
+        "_reason": "Superstar boost (Neymar/Vinicius last WC motivation) + squad value rank #6 (€35.7M avg) well aligned."
+    },
+    "Morocco": {
+        "alpha_offset": 0.10,
+        "beta_offset": -0.10,
+        "_reason": "DARK HORSE. Proven 2022 SF. 5-4-1 system undervalued by model. Squad value (€15.7M) underestimates collective strength. User pick."
+    },
+    "Mexico": {
+        "alpha_offset": 0.12,
+        "beta_offset": -0.10,
+        "_reason": "DARK HORSE. HOST NATION. Model rank #18 but squad value rank #28 (€6.4M avg) hurts them. Strong home crowd advantage at Azteca. User pick."
+    },
+    "Senegal": {
+        "alpha_offset": 0.10,
+        "beta_offset": -0.08,
+        "_reason": "DARK HORSE. Model rank #19 but squad value rank #12 (€16.9M avg) — model UNDERRATES them by 7 positions. Physical, organized. User pick."
+    },
+
+    "Germany": {
+        "alpha_offset": -0.05,
+        "beta_offset": 0.05,
+        "_reason": "Model rank #11 but squad value rank #4 (€39.8M avg). Model OVERRATES recent form — poor WC 2022 and 2018 exits still in training window."
+    },
+    "Belgium": {
+        "alpha_offset": -0.08,
+        "beta_offset": 0.08,
+        "_reason": "Model rank #20 but squad value rank #9 (€21.4M avg). Golden generation past peak. Lukaku aging. Model overrates via historical results."
+    },
+    "Ivory Coast": {
+        "alpha_offset": -0.05,
+        "beta_offset": 0.05,
+        "_reason": "Model rank #34 but squad value rank #11 (€19.8M avg). Slight upward correction — model underrates."
+    },
+    "United States": {
+        "alpha_offset": 0.07,
+        "beta_offset": -0.07,
+        "_reason": "HOST NATION. Model rank #31 but squad value rank #16 (€13.2M avg) — model severely underrates. Home advantage at MetLife (82k capacity)."
+    },
+    "Colombia": {
+        "alpha_offset": -0.08,
+        "beta_offset": 0.05,
+        "_reason": "Model rank #5 but squad value rank #20 (€11.6M avg) — model OVERRATES by 15 positions. Recent form inflated by CONMEBOL weak opponents."
+    },
+    "Japan": {
+        "alpha_offset": 0.05,
+        "beta_offset": -0.05,
+        "_reason": "Model rank #12 but squad value rank #22 (€10.1M avg). Consistently overperforms model — beat Germany+Spain in 2022."
+    },
+    "Iran": {
+        "alpha_offset": -0.10,
+        "beta_offset": 0.12,
+        "_reason": "Model rank #25 but squad value rank #45 (€1.0M avg) — model severely OVERRATES. Results inflated by weak Asian confederation."
+    },
+    "Jordan": {
+        "alpha_offset": -0.10,
+        "beta_offset": 0.12,
+        "_reason": "Model rank #33 but squad value rank #48 (€0.38M avg) — weakest squad in tournament, model overrates."
+    },
+    "Australia": {
+        "alpha_offset": -0.08,
+        "beta_offset": 0.08,
+        "_reason": "Model rank #23 but squad value rank #39 (€1.97M avg) — model OVERRATES by 16 positions."
+    },
+    "Panama": {
+        "alpha_offset": -0.10,
+        "beta_offset": 0.10,
+        "_reason": "Model rank #28 but squad value rank #41 (€1.4M avg) — model OVERRATES by 13 positions."
+    }
+}

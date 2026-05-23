@@ -1,0 +1,33 @@
+match_id,round,multiplier,slot_home,slot_away
+73,Round of 32,1,Runner-up Group A,Runner-up Group B
+74,Round of 32,1,Winner Group E,3rd Group ABCDF
+75,Round of 32,1,Winner Group F,Runner-up Group C
+76,Round of 32,1,Winner Group C,Runner-up Group F
+77,Round of 32,1,Winner Group I,3rd Group CDFGH
+78,Round of 32,1,Runner-up Group E,Runner-up Group I
+79,Round of 32,1,Winner Group A,3rd Group CEFHI
+80,Round of 32,1,Winner Group L,3rd Group EHIJK
+81,Round of 32,1,Winner Group D,3rd Group BEFIJ
+82,Round of 32,1,Winner Group G,3rd Group AEHIJ
+83,Round of 32,1,Runner-up Group K,Runner-up Group L
+84,Round of 32,1,Winner Group H,Runner-up Group J
+85,Round of 32,1,Winner Group B,3rd Group EFGIJ
+86,Round of 32,1,Winner Group J,Runner-up Group H
+87,Round of 32,1,Winner Group K,3rd Group DEIJL
+88,Round of 32,1,Runner-up Group D,Runner-up Group G
+89,Round of 16,2,Winner Match 74,Winner Match 77
+90,Round of 16,2,Winner Match 73,Winner Match 75
+91,Round of 16,2,Winner Match 76,Winner Match 78
+92,Round of 16,2,Winner Match 79,Winner Match 80
+93,Round of 16,2,Winner Match 83,Winner Match 84
+94,Round of 16,2,Winner Match 81,Winner Match 82
+95,Round of 16,2,Winner Match 86,Winner Match 88
+96,Round of 16,2,Winner Match 85,Winner Match 87
+97,Quarter-final,4,Winner Match 89,Winner Match 90
+98,Quarter-final,4,Winner Match 93,Winner Match 94
+99,Quarter-final,4,Winner Match 91,Winner Match 92
+100,Quarter-final,4,Winner Match 95,Winner Match 96
+101,Semi-final,8,Winner Match 97,Winner Match 98
+102,Semi-final,8,Winner Match 99,Winner Match 100
+103,Third-place play-off,16,Loser Match 101,Loser Match 102
+104,Final,16,Winner Match 101,Winner Match 102

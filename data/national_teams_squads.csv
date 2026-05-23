@@ -1,0 +1,1441 @@
+team,player_name,position,age,club,market_value_text,market_value_eur
+Algeria,Luca Zidane,Goalkeeper,28,Granada CF,€1.00m,1000000.0
+Algeria,Anthony Mandréa,Goalkeeper,29,SM Caen,€400k,400000.0
+Algeria,Melvin Mastil,Goalkeeper,26,FC Stade Nyonnais,€250k,250000.0
+Algeria,Kilian Belazzoug,Goalkeeper,19,Stade Rennais FC B,-,0.0
+Algeria,Ramy Bensebaini,Centre-Back,31,Borussia Dortmund,€7.00m,7000000.0
+Algeria,Sohaib Naïr,Centre-Back,24,EA Guingamp,€2.00m,2000000.0
+Algeria,Zineddine Belaid,Centre-Back,27,JS Kabylie,€1.50m,1500000.0
+Algeria,Aïssa Mandi,Centre-Back,34,LOSC Lille,€1.00m,1000000.0
+Algeria,Achref Abada,Centre-Back,26,USM Alger,€1.00m,1000000.0
+Algeria,Rayan Aït-Nouri,Left-Back,24,Manchester City,€40.00m,40000000.0
+Algeria,Mehdi Dorval,Left-Back,25,SSC Bari,€2.00m,2000000.0
+Algeria,Rafik Belghali,Right-Back,23,Hellas Verona,€7.00m,7000000.0
+Algeria,Ramiz Zerrouki,Defensive Midfield,27,FC Twente Enschede,€6.00m,6000000.0
+Algeria,Hicham Boudaoui,Central Midfield,26,OGC Nice,€12.00m,12000000.0
+Algeria,Yassine Titraoui,Central Midfield,22,Royal Charleroi SC,€7.00m,7000000.0
+Algeria,Ibrahim Maza,Attacking Midfield,20,Bayer 04 Leverkusen,€40.00m,40000000.0
+Algeria,Farès Chaïbi,Attacking Midfield,23,Eintracht Frankfurt,€15.00m,15000000.0
+Algeria,Houssem Aouar,Attacking Midfield,27,Al-Ittihad Club,€8.00m,8000000.0
+Algeria,Adil Aouchiche,Attacking Midfield,23,FC Schalke 04,€2.00m,2000000.0
+Algeria,Adil Boulbina,Left Winger,23,Al-Duhail SC,€3.00m,3000000.0
+Algeria,Riyad Mahrez,Right Winger,35,Al-Ahli SFC,€7.00m,7000000.0
+Algeria,Farès Ghedjemis,Right Winger,23,Frosinone Calcio,€5.50m,5500000.0
+Algeria,Amine Gouiri,Centre-Forward,26,Olympique Marseille,€28.00m,28000000.0
+Algeria,Mohamed Amoura,Centre-Forward,26,VfL Wolfsburg,€27.00m,27000000.0
+Algeria,Amin Chiakha,Centre-Forward,20,Rosenborg BK,€3.00m,3000000.0
+Algeria,Nadhir Benbouali,Centre-Forward,26,ETO FC,€1.20m,1200000.0
+Argentina,Emiliano Martínez,Goalkeeper,33,Aston Villa,€15.00m,15000000.0
+Argentina,Gerónimo Rulli,Goalkeeper,34,Olympique de Marseille,€8.00m,8000000.0
+Argentina,Juan Musso,Goalkeeper,32,Atletico Madrid,€3.00m,3000000.0
+Argentina,Walter Benítez,Goalkeeper,Unknown,Crystal Palace,€8.67m,8666666.666666666
+Argentina,Facundo Cambeses,Goalkeeper,Unknown,Racing Club,€8.67m,8666666.666666666
+Argentina,Santiago Beltran,Goalkeeper,Unknown,River Plate,€8.67m,8666666.666666666
+Argentina,Agustín Giay,Right-Back,22,Palmeiras,€10.00m,10000000.0
+Argentina,Gonzalo Montiel,Defender,Unknown,River Plate,€11.72m,11720000.0
+Argentina,Nahuel Molina,Right-Back,28,Atletico Madrid,€15.00m,15000000.0
+Argentina,Nicolás Capaldo,Defender,Unknown,Hamburger,€11.72m,11720000.0
+Argentina,Kevin Mac Allister,Central Midfield,27,Union Saint Gilloise,€80.00m,80000000.0
+Argentina,Lucas Martínez Quarta,Centre-Back,30,River Plate,€4.50m,4500000.0
+Argentina,Marcos Senesi,Centre-Back,29,Bournemouth,€22.00m,22000000.0
+Argentina,Lisandro Martínez,Goalkeeper,33,Manchester United,€15.00m,15000000.0
+Argentina,Nicolás Otamendi,Centre-Back,38,Benfica,€1.00m,1000000.0
+Argentina,Germán Pezzella,Defender,Unknown,River Plate,€11.72m,11720000.0
+Argentina,Leonardo Balerdi,Defender,Unknown,Marseille,€11.72m,11720000.0
+Argentina,Cristian Romero,Centre-Back,28,Tottenham,€50.00m,50000000.0
+Argentina,Lautaro Di Lollo,Defender,Unknown,Boca Juniors,€11.72m,11720000.0
+Argentina,Zaid Romero,Centre-Back,28,Getafe,€50.00m,50000000.0
+Argentina,Facundo Medina,Defender,Unknown,Marseille,€11.72m,11720000.0
+Argentina,Marcos Acuña,Left-Back,34,River Plate,€1.20m,1200000.0
+Argentina,Nicolás Tagliafico,Left-Back,33,Lyon,€5.00m,5000000.0
+Argentina,Gabriel Rojas,Left-Back,28,Racing Club,€4.00m,4000000.0
+Argentina,Máximo Perrone,Defensive Midfield,23,Como,€30.00m,30000000.0
+Argentina,Leandro Paredes,Defensive Midfield,31,Boca Juniors,€5.00m,5000000.0
+Argentina,Guido Rodríguez,Midfielder,Unknown,Valencia,€36.14m,36142857.14285714
+Argentina,Anibal Moreno,Midfielder,Unknown,River Plate,€36.14m,36142857.14285714
+Argentina,Milton Delgado,Midfielder,Unknown,Boca Juniors,€36.14m,36142857.14285714
+Argentina,Alan Varela,Midfielder,Unknown,Porto,€36.14m,36142857.14285714
+Argentina,Ezequiel Fernández,Central Midfield,25,Bayer Leverkusen,€90.00m,90000000.0
+Argentina,Rodrigo De Paul,Central Midfield,31,Inter Miami,€15.00m,15000000.0
+Argentina,Exequiel Palacios,Central Midfield,27,Bayer Leverkusen,€30.00m,30000000.0
+Argentina,Enzo Fernández,Central Midfield,25,Chelsea,€90.00m,90000000.0
+Argentina,Alexis Mac Allister,Central Midfield,27,Liverpool,€80.00m,80000000.0
+Argentina,Giovani Lo Celso,Midfielder,Unknown,Real Betis,€36.14m,36142857.14285714
+Argentina,Nicolas Domínguez,Midfielder,Unknown,Nottingham Forest,€36.14m,36142857.14285714
+Argentina,Emiliano Buendía,Midfielder,Unknown,Aston Villa,€36.14m,36142857.14285714
+Argentina,Valentín Barco,Central Midfield,21,Strasbourg,€35.00m,35000000.0
+Argentina,Lionel Messi,Right Winger,38,Inter Miami,€15.00m,15000000.0
+Argentina,Nicolas Paz,Attacking Midfield,21,Como,€65.00m,65000000.0
+Argentina,Franco Mastantuono,Right Winger,18,Real Madrid,€45.00m,45000000.0
+Argentina,Thiago Almada,Left Winger,25,Atletico Madrid,€20.00m,20000000.0
+Argentina,Tomas Aranda,Forward,Unknown,Boca Juniors,€56.00m,56000000.0
+Argentina,Nicolás González,Left Winger,28,Atletico Madrid,€24.00m,24000000.0
+Argentina,Alejandro Garnacho,Forward,Unknown,Chelsea,€56.00m,56000000.0
+Argentina,Giuliano Simeone,Right Winger,23,Atletico Madrid,€40.00m,40000000.0
+Argentina,Matías Soule,Forward,Unknown,Roma,€56.00m,56000000.0
+Argentina,Claudio Echeverri,Forward,Unknown,Girona,€56.00m,56000000.0
+Argentina,Gianluca Prestianni,Right Winger,20,Benfica,€12.00m,12000000.0
+Argentina,Santiago Castro,Forward,Unknown,Bologna,€56.00m,56000000.0
+Argentina,Lautaro Martínez,Goalkeeper,33,Inter Milan,€15.00m,15000000.0
+Argentina,Jose Manuel Lopez,Centre-Forward,25,Palmeiras,€22.00m,22000000.0
+Argentina,Julián Álvarez,Centre-Forward,26,Atletico Madrid,€90.00m,90000000.0
+Argentina,Mateo Pellegrino,Forward,Unknown,Parma,€56.00m,56000000.0
+Australia,Mathew Ryan,Goalkeeper,34,Levante UD,€2.00m,2000000.0
+Australia,Patrick Beach,Goalkeeper,22,Melbourne City FC,€900k,900000.0
+Australia,Paul Izzo,Goalkeeper,31,Randers FC,€600k,600000.0
+Australia,Alessandro Circati,Centre-Back,22,Parma Calcio 1913,€10.00m,10000000.0
+Australia,Cameron Burgess,Centre-Back,30,Swansea City,€1.80m,1800000.0
+Australia,Lucas Herrington,Centre-Back,18,Colorado Rapids,€1.50m,1500000.0
+Australia,Kye Rowles,Centre-Back,27,D.C. United,€1.20m,1200000.0
+Australia,Milos Degenek,Centre-Back,32,APOEL Nicosia,€500k,500000.0
+Australia,Jordan Bos,Left-Back,23,Feyenoord Rotterdam,€8.00m,8000000.0
+Australia,Aziz Behich,Left-Back,35,Melbourne City FC,€275k,275000.0
+Australia,Jacob Italiano,Right-Back,24,Grazer AK 1902,€400k,400000.0
+Australia,Jason Geria,Right-Back,33,Albirex Niigata,€400k,400000.0
+Australia,Aiden O'Neill,Defensive Midfield,27,New York City FC,€3.00m,3000000.0
+Australia,Kai Trewin,Defensive Midfield,25,New York City FC,€1.00m,1000000.0
+Australia,Paul Okon-Engstler,Defensive Midfield,21,Sydney FC,€800k,800000.0
+Australia,Patrick Yazbek,Central Midfield,24,Nashville SC,€3.50m,3500000.0
+Australia,Riley McGree,Central Midfield,27,Middlesbrough FC,€2.80m,2800000.0
+Australia,Connor Metcalfe,Central Midfield,26,FC St. Pauli,€2.00m,2000000.0
+Australia,Alex Robertson,Central Midfield,23,Cardiff City,€1.50m,1500000.0
+Australia,Ajdin Hrustic,Central Midfield,29,Heracles Almelo,€700k,700000.0
+Australia,Nishan Velupillay,Left Winger,25,Melbourne Victory,€550k,550000.0
+Australia,Awer Mabil,Left Winger,30,CD Castellón,€400k,400000.0
+Australia,Nestory Irankunda,Right Winger,20,Watford FC,€6.00m,6000000.0
+Australia,Ante Suto,Centre-Forward,25,Hibernian FC,€700k,700000.0
+Australia,Deni Jurić,Centre-Forward,28,Wisla Plock,€500k,500000.0
+Australia,Martin Boyle,Centre-Forward,33,Hibernian FC,€300k,300000.0
+Austria,Alexander Schlager,Goalkeeper,30,RB Salzburg,€2.50m,2500000.0
+Austria,Florian Wiegele,Goalkeeper,25,Viktoria Plzen,€2.20m,2200000.0
+Austria,Patrick Pentz,Goalkeeper,29,Brondby,€2.20m,2200000.0
+Austria,David Affengruber,Centre-Back,25,Elche,€9.00m,9000000.0
+Austria,Kevin Danso,Centre-Back,27,Tottehham,€20.00m,20000000.0
+Austria,Stefan Posch,Centre-Back,29,Mainz 05,€5.50m,5500000.0
+Austria,David Alaba,Centre-Back,33,Real Madrid,€3.50m,3500000.0
+Austria,Philipp Lienhart,Centre-Back,29,SC Freiburg,€12.00m,12000000.0
+Austria,Philipp Mwene,Left-Back,32,Mainz 05,€1.50m,1500000.0
+Austria,Alexander Prass,Left Midfield,24,TSG Hoffenheim,€7.00m,7000000.0
+Austria,Marco Friedl,Centre-Back,28,Werder Bremen,€12.00m,12000000.0
+Austria,Michael Svoboda,Centre-Back,27,Venezia,€3.00m,3000000.0
+Austria,Xaver Schlager,Central Midfield,28,RB Leipzig,€10.00m,10000000.0
+Austria,Nicolas Seiwald,Defensive Midfield,25,RB Leipzig,€22.00m,22000000.0
+Austria,Marcel Sabitzer,Central Midfield,32,Borussia Dortmund,€7.00m,7000000.0
+Austria,Florian Grillitsch,Defensive Midfield,30,Braga,€2.00m,2000000.0
+Austria,Carney Chukwuemeka,Central Midfield,22,Borussia Dortmund,€20.00m,20000000.0
+Austria,Romano Schmid,Attacking Midfield,26,Werder Bremen,€15.00m,15000000.0
+Austria,Christoph Baumgartner,Attacking Midfield,26,RB Leipzig,€30.00m,30000000.0
+Austria,Konrad Laimer,Right-Back,28,Bayern Munich,€32.00m,32000000.0
+Austria,Patrick Wimmer,Right Winger,24,Wolfsburg,€15.00m,15000000.0
+Austria,Paul Wanner,Attacking Midfield,20,PSV Eindhoven,€18.00m,18000000.0
+Austria,Alessandro Schopf,Central Midfield,32,Wolfsberger AC,€900k,900000.0
+Austria,Marko Arnautovic,Centre-Forward,37,Red Star Belgrade,€2.50m,2500000.0
+Austria,Michael Gregoritsch,Centre-Forward,32,FC Augsburg,€1.50m,1500000.0
+Austria,Sasa Kalajdzic,Centre-Forward,28,LASK Linz,€2.00m,2000000.0
+Belgium,Thibaut Courtois,Goalkeeper,34,Real Madrid,€18.00m,18000000.0
+Belgium,Senne Lammens,Goalkeeper,23,Manchester United,€30.00m,30000000.0
+Belgium,Mike Penders,Goalkeeper,20,Chelsea,€22.00m,22000000.0
+Belgium,Timothy Castagne,Right-Back,30,Fulham,€10.00m,10000000.0
+Belgium,Zeno Debast,Centre-Back,22,Sporting CP,€30.00m,30000000.0
+Belgium,Maxim De Cuyper,Left-Back,25,Brighton & Hove Albion,€22.00m,22000000.0
+Belgium,Koni De Winter,Centre-Back,23,AC Milan,€23.00m,23000000.0
+Belgium,Brandon Mechele,Centre-Back,33,Club Brugge,€3.00m,3000000.0
+Belgium,Thomas Meunier,Right-Back,34,Lille,€1.80m,1800000.0
+Belgium,Nathan Ngoy,Centre-Back,22,Lille,€20.00m,20000000.0
+Belgium,Joaquin Seys,Left-Back,21,Club Brugge,€17.00m,17000000.0
+Belgium,Arthur Theate,Centre-Back,25,Eintracht Frankfurt,€20.00m,20000000.0
+Belgium,Kevin De Bruyne,Attacking Midfield,34,Napoli,€10.00m,10000000.0
+Belgium,Amadou Onana,Defensive Midfield,24,Aston Villa,€45.00m,45000000.0
+Belgium,Nicolas Raskin,Defensive Midfield,25,Rangers,€12.00m,12000000.0
+Belgium,Youri Tielemans,Central Midfield,29,Aston Villa,€35.00m,35000000.0
+Belgium,Hans Vanaken,Attacking Midfield,33,Club Brugge,€6.00m,6000000.0
+Belgium,Axel Witsel,Defensive Midfield,37,Girona,€1.40m,1400000.0
+Belgium,Charles De Ketelaere,Attacking Midfield,25,Atalanta,€35.00m,35000000.0
+Belgium,Jérémy Doku,Left Winger,23,Manchester City,€65.00m,65000000.0
+Belgium,Matias Fernandez-Pardo,Centre-Forward,21,Lille,€30.00m,30000000.0
+Belgium,Romelu Lukaku,Centre-Forward,33,Napoli,€12.00m,12000000.0
+Belgium,Dodi Lukebakio,Right Winger,28,Benfica,€20.00m,20000000.0
+Belgium,Diego Moreira,Left Midfield,21,Strasbourg,€25.00m,25000000.0
+Belgium,Alexis Saelemaekers,Right Midfield,26,AC Milan,€25.00m,25000000.0
+Belgium,Leandro Trossard,Left Winger,31,Arsenal,€20.00m,20000000.0
+Bosnia and Herzegovina,Nikola Vasilj,Goalkeeper,30,St Pauli,€4.50m,4500000.0
+Bosnia and Herzegovina,Martin Zlomislic,Goalkeeper,27,Rijeka,€2.00m,2000000.0
+Bosnia and Herzegovina,Osman Hadzikic,Goalkeeper,30,Slaven Belupo,€400k,400000.0
+Bosnia and Herzegovina,Sead Kolasinac,Centre-Back,32,Atalanta,€6.00m,6000000.0
+Bosnia and Herzegovina,Amar Dedic,Right-Back,23,Benfica,€15.00m,15000000.0
+Bosnia and Herzegovina,Nihad Mujakic,Centre-Back,28,Gaziantep,€1.20m,1200000.0
+Bosnia and Herzegovina,Nikola Katic,Centre-Back,29,Schalke 04,€1.80m,1800000.0
+Bosnia and Herzegovina,Tarik Muharemovic,Centre-Back,23,Sassuolo,€20.00m,20000000.0
+Bosnia and Herzegovina,Stjepan Radeljic,Centre-Back,28,Rijeka,€2.80m,2800000.0
+Bosnia and Herzegovina,Dennis Hadzikadunic,Centre-Back,27,Sampdoria,€1.30m,1300000.0
+Bosnia and Herzegovina,Nidal Celik,Centre-Back,19,Lens,€4.00m,4000000.0
+Bosnia and Herzegovina,Amir Hadziahmetovic,Defensive Midfield,29,Hull City,€4.20m,4200000.0
+Bosnia and Herzegovina,Ivan Sunjic,Defensive Midfield,29,Pafos,€1.80m,1800000.0
+Bosnia and Herzegovina,Ivan Basic,Central Midfield,24,Astana,€1.20m,1200000.0
+Bosnia and Herzegovina,Dzenis Burnic,Defensive Midfield,27,Karlsruher SC,€1.20m,1200000.0
+Bosnia and Herzegovina,Ermin Mahmic,Attacking Midfield,21,Slovan Liberec,€5.00m,5000000.0
+Bosnia and Herzegovina,Benjamin Tahirovic,Central Midfield,23,Brondby,€4.50m,4500000.0
+Bosnia and Herzegovina,Amar Memic,Right Midfield,25,Viktoria Plzen,€4.50m,4500000.0
+Bosnia and Herzegovina,Armin Gigovic,Central Midfield,24,Young Boys,€2.50m,2500000.0
+Bosnia and Herzegovina,Kerim Alajbegovic,Left Winger,18,RB Salzburg,€15.00m,15000000.0
+Bosnia and Herzegovina,Esmir Bajraktarevic,Right Winger,21,PSV Eindhoven,€5.00m,5000000.0
+Bosnia and Herzegovina,Ermedin Demirovic,Centre-Forward,28,VfB Stuttgart,€22.00m,22000000.0
+Bosnia and Herzegovina,Jovo Lukic,Centre-Forward,27,Universitatea Cluj,€1.50m,1500000.0
+Bosnia and Herzegovina,Samed Bazdar,Centre-Forward,22,Jagiellonia Bialystok,€1.50m,1500000.0
+Bosnia and Herzegovina,Haris Tabakovic,Centre-Forward,31,Borussia Moenchengladbach,€3.00m,3000000.0
+Bosnia and Herzegovina,Edin Dzeko,Centre-Forward,40,Schalke 04,€1.50m,1500000.0
+Brazil,Alisson,Goalkeeper,33,Liverpool,€17.00m,17000000.0
+Brazil,Éderson,Goalkeeper,32,Fenerbahce,€13.00m,13000000.0
+Brazil,Weverton,Goalkeeper,38,Grêmio,€700k,700000.0
+Brazil,Alex Sandro,Left-Back,35,Flamengo,€1.50m,1500000.0
+Brazil,Bremer,Centre-Back,29,Juventus,€35.00m,35000000.0
+Brazil,Danilo,Central Midfield,25,Flamengo,€24.00m,24000000.0
+Brazil,Douglas Santos,Left-Back,32,Zenit St. Petersburg,€8.00m,8000000.0
+Brazil,Gabriel Magalhães,Centre-Back,28,Arsenal,€75.00m,75000000.0
+Brazil,Léo Pereira,Centre-Back,30,Flamengo,€10.00m,10000000.0
+Brazil,Marquinhos,Centre-Back,32,Paris Saint-Germain,€30.00m,30000000.0
+Brazil,Roger Ibañez,Centre-Back,27,Al Ahli,€17.00m,17000000.0
+Brazil,Wesley,Right-Back,22,AS Roma,€40.00m,40000000.0
+Brazil,Bruno Guimarães,Central Midfield,28,Newcastle United,€75.00m,75000000.0
+Brazil,Casemiro,Defensive Midfield,34,Manchester United,€8.00m,8000000.0
+Brazil,Danilo Santos,Central Midfield,25,Botafogo,€24.00m,24000000.0
+Brazil,Fabinho,Defensive Midfield,32,Al Ittihad,€13.00m,13000000.0
+Brazil,Lucas Paquetá,Attacking Midfield,28,Flamengo,€35.00m,35000000.0
+Brazil,Endrick,Centre-Forward,19,Lyon,€35.00m,35000000.0
+Brazil,Gabriel Martinelli,Left Winger,24,Arsenal,€45.00m,45000000.0
+Brazil,Igor Thiago,Centre-Forward,24,Brentford,€50.00m,50000000.0
+Brazil,Luiz Henrique,Right Winger,25,Zenit St. Petersburg,€24.00m,24000000.0
+Brazil,Matheus Cunha,Centre-Forward,26,Manchester United,€70.00m,70000000.0
+Brazil,Neymar,Attacking Midfield,34,Santos,€10.00m,10000000.0
+Brazil,Raphinha,Left Winger,29,Barcelona,€80.00m,80000000.0
+Brazil,Rayan,Right Winger,19,Bournemouth,€40.00m,40000000.0
+Brazil,Vinícius Júnior,Left Winger,25,Real Madrid,€150.00m,150000000.0
+Cabo Verde,Vozinha,Goalkeeper,39,Chaves,€50k,50000.0
+Cabo Verde,Marcio Rosa,Goalkeeper,29,Montana,€300k,300000.0
+Cabo Verde,CJ dos Santos,Goalkeeper,25,San Diego FC,€1.20m,1200000.0
+Cabo Verde,Steven Moreira,Right-Back,31,Columbus Crew,€1.50m,1500000.0
+Cabo Verde,Wagner Pina,Right-Back,23,Trabzonspor,€8.00m,8000000.0
+Cabo Verde,Joao Paulo,Defensive Midfield,27,FCSB,€700k,700000.0
+Cabo Verde,Sidny Lopes Cabral,Right-Back,23,Benfica,€5.00m,5000000.0
+Cabo Verde,Logan Costa,Centre-Back,25,Villarreal,€18.00m,18000000.0
+Cabo Verde,Pico,Defender,Unknown,Shamrock Rovers,€4.26m,4262500.0
+Cabo Verde,Kelvin Pires,Centre-Back,25,SJK,€300k,300000.0
+Cabo Verde,Stopira,Centre-Back,38,Torreense,€50k,50000.0
+Cabo Verde,Diney,Centre-Back,31,Al Bataeh,€1.00m,1000000.0
+Cabo Verde,Jamiro Monteiro,Central Midfield,32,PEC Zwolle,€750k,750000.0
+Cabo Verde,Telmo Arcanjo,Right Winger,24,Vitoria Guimaraes,€3.00m,3000000.0
+Cabo Verde,Yannick Semedo,Central Midfield,30,Farense,€300k,300000.0
+Cabo Verde,Laros Duarte,Defensive Midfield,29,Puskas Akademia,€1.00m,1000000.0
+Cabo Verde,Deroy Duarte,Central Midfield,26,Ludogorets Razgrad,€1.80m,1800000.0
+Cabo Verde,Kevin Pina,Right-Back,23,Krasnodar,€8.00m,8000000.0
+Cabo Verde,Ryan Mendes,Left Winger,36,Igdir,€200k,200000.0
+Cabo Verde,Willy Semedo,Left Winger,32,Omonia,€1.00m,1000000.0
+Cabo Verde,Garry Rodrigues,Right Winger,35,Apollon Limassol,€325k,325000.0
+Cabo Verde,Jovane Cabral,Left Winger,27,Estrela Amadora,€800k,800000.0
+Cabo Verde,Nuno da Costa,Centre-Forward,35,Istanbul Basaksehir,€500k,500000.0
+Cabo Verde,Dailon Livramento,Centre-Forward,25,Casa Pia,€800k,800000.0
+Cabo Verde,Gilson Benchimol,Centre-Forward,24,Akron Tolyatti,€900k,900000.0
+Cabo Verde,Helio Varela,Left Winger,24,Maccabi Tel Aviv,€1.20m,1200000.0
+Canada,Dayne St. Clair,Goalkeeper,29,Inter Miami CF,€3.50m,3500000.0
+Canada,Maxime Crépeau,Goalkeeper,32,Orlando City SC,€2.00m,2000000.0
+Canada,Owen Goodman,Goalkeeper,22,Barnsley FC,€550k,550000.0
+Canada,Derek Cornelius,Centre-Back,28,Rangers FC,€2.50m,2500000.0
+Canada,Joel Waterman,Centre-Back,30,Chicago Fire FC,€2.50m,2500000.0
+Canada,Kamal Miller,Centre-Back,29,Portland Timbers,€2.50m,2500000.0
+Canada,Luc De Fougerolles,Centre-Back,20,FCV Dender EH,€1.00m,1000000.0
+Canada,Jahkeele Marshall-Rutty,Right-Back,21,Red Bull New York,€1.50m,1500000.0
+Canada,Richie Laryea,Right-Back,31,Toronto FC,€1.00m,1000000.0
+Canada,Niko Sigur,Defensive Midfield,22,HNK Hajduk Split,€4.00m,4000000.0
+Canada,Ralph Priso,Defensive Midfield,23,Vancouver Whitecaps FC,€800k,800000.0
+Canada,Ismaël Koné,Central Midfield,23,US Sassuolo,€20.00m,20000000.0
+Canada,Nathan-Dylan Saliba,Central Midfield,22,RSC Anderlecht,€6.00m,6000000.0
+Canada,Jonathan Osorio,Central Midfield,33,Toronto FC,€1.20m,1200000.0
+Canada,Mathieu Choinière,Central Midfield,27,Los Angeles FC,€800k,800000.0
+Canada,Ali Ahmed,Left Midfield,25,Norwich City,€4.00m,4000000.0
+Canada,Marcelo Flores,Left Winger,22,Tigres UANL,€4.00m,4000000.0
+Canada,Liam Millar,Left Winger,26,Hull City,€2.80m,2800000.0
+Canada,Junior Hoilett,Left Winger,35,Swindon Town,€25k,25000.0
+Canada,Tajon Buchanan,Right Winger,27,Villarreal CF,€12.00m,12000000.0
+Canada,Jonathan David,Centre-Forward,26,Juventus FC,€35.00m,35000000.0
+Canada,Tani Oluwaseyi,Centre-Forward,26,Villarreal CF,€8.00m,8000000.0
+Canada,Daniel Jebbison,Centre-Forward,22,Preston North End,€6.00m,6000000.0
+Canada,Cyle Larin,Centre-Forward,31,Southampton FC,€3.50m,3500000.0
+Canada,Jacen Russell-Rowe,Centre-Forward,23,FC Toulouse,€3.50m,3500000.0
+Canada,Aribim Pepple,Centre-Forward,23,Plymouth Argyle,€375k,375000.0
+Colombia,David Ospina,Goalkeeper,37,Atlético Nacional,€200k,200000.0
+Colombia,Álvaro Montero,Goalkeeper,31,Vélez Sarsfield,€2.50m,2500000.0
+Colombia,Camilo Vargas,Goalkeeper,37,Atlas,€500k,500000.0
+Colombia,Mosquera Marmolejo,Goalkeeper,Unknown,Independiente Santa Fe,€1.07m,1066666.6666666667
+Colombia,Aldair Quintana,Goalkeeper,Unknown,Independiente del Valle,€1.07m,1066666.6666666667
+Colombia,Kevin Mier,Goalkeeper,Unknown,Cruz Azul,€1.07m,1066666.6666666667
+Colombia,Daniel Muñoz,Right-Back,29,Crystal Palace,€27.00m,27000000.0
+Colombia,Jhon Lucumí,Centre-Back,27,Bologna,€25.00m,25000000.0
+Colombia,Álvaro Angulo,Defender,Unknown,Pumas,€12.04m,12037500.0
+Colombia,Santiago Arias,Right-Back,34,Independiente,€1.50m,1500000.0
+Colombia,Davinson Sánchez,Centre-Back,29,Galatasaray,€18.00m,18000000.0
+Colombia,Johan Mojica,Left-Back,33,Mallorca,€1.80m,1800000.0
+Colombia,Yerry Mina,Defender,Unknown,Cagliari,€12.04m,12037500.0
+Colombia,Cristian Borja,Defender,Unknown,Club América,€12.04m,12037500.0
+Colombia,Juan Cabal,Left-Back,25,Juventus,€9.00m,9000000.0
+Colombia,Carlos Cuesta,Defender,Unknown,Vasco da Gama,€12.04m,12037500.0
+Colombia,Willer Ditta,Defender,Unknown,Cruz Azul,€12.04m,12037500.0
+Colombia,Junior Hernández,Defender,Unknown,Deportes Tolima,€12.04m,12037500.0
+Colombia,Deiver Machado,Left-Back,32,Nantes,€2.00m,2000000.0
+Colombia,Yerson Mosquera,Centre-Back,25,Wolverhampton Wanderers,€12.00m,12000000.0
+Colombia,Édier Ocampo,Defender,Unknown,Vancouver Whitecaps,€12.04m,12037500.0
+Colombia,Jhohan Romaña,Defender,Unknown,San Lorenzo,€12.04m,12037500.0
+Colombia,Andrés Román,Defender,Unknown,Atlético Nacional,€12.04m,12037500.0
+Colombia,Jorge Carrascal,Attacking Midfield,27,Flamengo,€11.00m,11000000.0
+Colombia,Sebastian Gomez,Left Winger,23,Coritiba,€8.00m,8000000.0
+Colombia,Nelson Deossa,Midfielder,Unknown,Real Betis,€13.25m,13250000.0
+Colombia,Kevin Castaño,Defensive Midfield,25,River Plate,€6.50m,6500000.0
+Colombia,Gustavo Puerta,Central Midfield,22,Racing Santander,€5.00m,5000000.0
+Colombia,Juan Manuel Rengifo,Midfielder,Unknown,Atlético Nacional,€13.25m,13250000.0
+Colombia,Johan Rojas,Midfielder,Unknown,Vasco da Gama,€13.25m,13250000.0
+Colombia,Juan Fernando Quintero,Attacking Midfield,33,River Plate,€2.00m,2000000.0
+Colombia,Juan Portilla,Midfielder,Unknown,Athletico Paranaense,€13.25m,13250000.0
+Colombia,Jordan Barrera,Midfielder,Unknown,Botafogo,€13.25m,13250000.0
+Colombia,Jhon Solís,Midfielder,Unknown,Birmingham City,€13.25m,13250000.0
+Colombia,Jefferson Lerma,Defensive Midfield,31,Crystal Palace,€8.00m,8000000.0
+Colombia,Richard Ríos,Defensive Midfield,25,Benfica,€22.00m,22000000.0
+Colombia,Jhon Arias,Right Winger,28,Palmeiras,€15.00m,15000000.0
+Colombia,Wilmar Barrios,Midfielder,Unknown,Zenit St. Petersburg,€13.25m,13250000.0
+Colombia,Juan Cuadrado,Midfielder,Unknown,Pisa,€13.25m,13250000.0
+Colombia,Yáser Asprilla,Midfielder,Unknown,Galatasaray,€13.25m,13250000.0
+Colombia,James Rodríguez,Attacking Midfield,34,Minnesota United,€2.00m,2000000.0
+Colombia,Luis Díaz,Left Winger,29,Bayern Munich,€70.00m,70000000.0
+Colombia,Jhon Córdoba,Centre-Forward,33,Krasnodar,€10.00m,10000000.0
+Colombia,Luis Suárez,Centre-Forward,28,Sporting CP,€28.00m,28000000.0
+Colombia,Sebastián Villa,Forward,Unknown,Independiente Rivadavia,€14.00m,14000000.0
+Colombia,Neyser Villarreal,Forward,Unknown,Cruzeiro,€14.00m,14000000.0
+Colombia,Kevin Viveros,Forward,Unknown,Athletico Paranaense,€14.00m,14000000.0
+Colombia,Stiven Mendoza,Forward,Unknown,Athletico Paranaense,€14.00m,14000000.0
+Colombia,Edwuin Cetré,Forward,Unknown,Estudiantes de La Plata,€14.00m,14000000.0
+Colombia,Jhon Durán,Forward,Unknown,Zenit St. Petersburg,€14.00m,14000000.0
+Colombia,Andrés Gómez,Left Winger,23,Vasco da Gama,€8.00m,8000000.0
+Colombia,Rafael Santos Borré,Centre-Forward,30,Internacional,€4.00m,4000000.0
+Colombia,Jaminton Campaz,Left Winger,25,Rosario Central,€5.50m,5500000.0
+Colombia,Johan Carbonero,Left Winger,26,Internacional,€4.00m,4000000.0
+Colombia,Cucho Hernández,Forward,Unknown,Real Betis,€14.00m,14000000.0
+Croatia,Dominik Livakovic,Goalkeeper,31,Dinamo Zagreb,€4.00m,4000000.0
+Croatia,Dominik Kotarski,Goalkeeper,26,Kobenhavn,€6.00m,6000000.0
+Croatia,Ivor Pandur,Goalkeeper,26,Hull City,€3.50m,3500000.0
+Croatia,Josko Gvardiol,Centre-Back,24,Manchester City,€70.00m,70000000.0
+Croatia,Duje Caleta-Car,Centre-Back,29,Real Sociedad,€3.00m,3000000.0
+Croatia,Josip Sutalo,Centre-Back,26,Ajax,€15.00m,15000000.0
+Croatia,Josip Stanisic,Right-Back,26,Bayern Munich,€35.00m,35000000.0
+Croatia,Marin Pongracic,Centre-Back,28,Fiorentina,€7.50m,7500000.0
+Croatia,Martin Erlic,Centre-Back,28,Midtjylland,€4.00m,4000000.0
+Croatia,Luka Vuskovic,Centre-Back,19,Hamburg,€60.00m,60000000.0
+Croatia,Luka Modric,Central Midfield,40,AC Milan,€4.00m,4000000.0
+Croatia,Mateo Kovacic,Central Midfield,32,Manchester City,€12.00m,12000000.0
+Croatia,Mario Pasalic,Central Midfield,31,Atalanta,€7.00m,7000000.0
+Croatia,Nikola Vlasic,Attacking Midfield,28,Torino,€9.00m,9000000.0
+Croatia,Luka Sucic,Central Midfield,23,Real Sociedad,€10.00m,10000000.0
+Croatia,Martin Baturina,Attacking Midfield,23,Como,€24.00m,24000000.0
+Croatia,Kristijan Jakic,Defensive Midfield,29,Augsburg,€6.00m,6000000.0
+Croatia,Petar Sucic,Central Midfield,22,Inter Milan,€30.00m,30000000.0
+Croatia,Nikola Moro,Defensive Midfield,28,Bologna,€6.50m,6500000.0
+Croatia,Toni Fruk,Attacking Midfield,25,Rijeka,€9.00m,9000000.0
+Croatia,Ivan Perisic,Left Winger,37,PSV Eindhoven,€1.30m,1300000.0
+Croatia,Andrej Kramaric,Attacking Midfield,34,Hoffenheim,€3.00m,3000000.0
+Croatia,Ante Budimir,Centre-Forward,34,Osasuna,€3.00m,3000000.0
+Croatia,Marco Pasalic,Right Winger,25,Orlando City,€6.50m,6500000.0
+Croatia,Petar Musa,Centre-Forward,28,FC Dallas,€8.00m,8000000.0
+Croatia,Igor Matanovic,Centre-Forward,23,Freiburg,€10.00m,10000000.0
+Curaçao,Eloy Room,Goalkeeper,37,Miami FC,€150k,150000.0
+Curaçao,Tyrick Bodak,Goalkeeper,24,Telstar,€25k,25000.0
+Curaçao,Trevor Doornbusch,Goalkeeper,26,VVV Venlo,€50k,50000.0
+Curaçao,Riechedly Bazoer,Centre-Back,29,Konyaspor,€2.20m,2200000.0
+Curaçao,Joshua Brenet,Right-Back,32,Kayserispor,€1.20m,1200000.0
+Curaçao,Roshon van Eijma,Centre-Back,27,RKC Waalwijk,€375k,375000.0
+Curaçao,Sherel Floranus,Left-Back,27,PEC Zwolle,€800k,800000.0
+Curaçao,Deveron Fonville,Centre-Back,23,NEC Nijmegen,€1.00m,1000000.0
+Curaçao,Jurien Gaari,Centre-Back,32,Abha,€400k,400000.0
+Curaçao,Armando Obispo,Centre-Back,27,PSV Eindhoven,€4.00m,4000000.0
+Curaçao,Shurandy Sambo,Right-Back,24,Sparta Rotterdam,€1.50m,1500000.0
+Curaçao,Juninho Bacuna,Central Midfield,28,Volendam,€2.20m,2200000.0
+Curaçao,Leandro Bacuna,Central Midfield,34,Igdir,€250k,250000.0
+Curaçao,Livano Comenencia,Right-Back,22,Zurich,€700k,700000.0
+Curaçao,Kevin Felida,Defensive Midfield,26,Den Bosch,€350k,350000.0
+Curaçao,Ar'jany Martha,Right Winger,22,Rotherham United,€700k,700000.0
+Curaçao,Tyrese Noslin,Right Midfield,23,Telstar,€750k,750000.0
+Curaçao,Godfried Roemeratoe,Defensive Midfield,26,RKC Waalwijk,€400k,400000.0
+Curaçao,Jeremy Antonisse,Left Winger,24,Kifisia,€800k,800000.0
+Curaçao,Tahith Chong,Attacking Midfield,26,Sheffield United,€4.50m,4500000.0
+Curaçao,Kenji Gorre,Left Winger,31,Maccabi Haifa,€650k,650000.0
+Curaçao,Sontje Hansen,Right Winger,24,Middlesbrough,€4.00m,4000000.0
+Curaçao,Gervane Kastaneer,Centre-Forward,29,Terengganu,€175k,175000.0
+Curaçao,Brandley Kuwas,Right Winger,33,Volendam,€300k,300000.0
+Curaçao,Jurgen Locadia,Centre-Forward,32,Miami FC,€200k,200000.0
+Curaçao,Jearl Margaritha,Left Winger,26,Beveren,€1.00m,1000000.0
+Czech Republic,Lukas Hornicek,Goalkeeper,23,Braga,€15.00m,15000000.0
+Czech Republic,Martin Jedlicka,Goalkeeper,28,Banik Ostrava,€2.00m,2000000.0
+Czech Republic,Antonín Kinsky,Goalkeeper,Unknown,Tottenham,€8.00m,8000000.0
+Czech Republic,Jan Koutny,Goalkeeper,Unknown,Sigma Olomouc,€8.00m,8000000.0
+Czech Republic,Matej Kovar,Goalkeeper,26,PSV Eindhoven,€7.00m,7000000.0
+Czech Republic,Jakub Markovic,Goalkeeper,Unknown,Slavia Prague,€8.00m,8000000.0
+Czech Republic,Jindrich Stanek,Goalkeeper,Unknown,Slavia Prague,€8.00m,8000000.0
+Czech Republic,Vladimír Coufal,Right-Back,33,TSG Hoffenheim,€2.70m,2700000.0
+Czech Republic,David Douděra,Defender,Unknown,Slavia Prague,€7.66m,7662500.0
+Czech Republic,Matěj Hadaš,Defender,Unknown,Sigma Olomouc,€7.66m,7662500.0
+Czech Republic,Tomáš Holeš,Centre-Back,33,Slavia Prague,€1.00m,1000000.0
+Czech Republic,Robin Hranáč,Centre-Back,26,TSG Hoffenheim,€10.00m,10000000.0
+Czech Republic,Štěpán Chaloupek,Centre-Back,23,Slavia Prague,€10.00m,10000000.0
+Czech Republic,Václav Jemelka,Defender,Unknown,Viktoria Plzen,€7.66m,7662500.0
+Czech Republic,David Jurásek,Left-Back,25,Slavia Prague,€5.00m,5000000.0
+Czech Republic,Ladislav Krejčí,Centre-Back,27,Wolverhampton Wanderers,€22.00m,22000000.0
+Czech Republic,Karel Spáčil,Defender,Unknown,Viktoria Plzen,€7.66m,7662500.0
+Czech Republic,Adam Ševínský,Defender,Unknown,Sparta Prague,€7.66m,7662500.0
+Czech Republic,Martin Vitík,Centre-Back,23,Bologna,€10.00m,10000000.0
+Czech Republic,Tomáš Vlček,Defender,Unknown,Slavia Prague,€7.66m,7662500.0
+Czech Republic,Jaroslav Zelený,Centre-Back,33,Sparta Prague,€600k,600000.0
+Czech Republic,David Zima,Defender,Unknown,Slavia Prague,€7.66m,7662500.0
+Czech Republic,Lukas Ambros,Midfielder,Unknown,Gornik Zabrze,€7.41m,7408333.333333333
+Czech Republic,Michal Beran,Midfielder,Unknown,Sigma Olomouc,€7.41m,7408333.333333333
+Czech Republic,Pavel Bucha,Midfielder,Unknown,FC Cincinnati,€7.41m,7408333.333333333
+Czech Republic,Lukás Cerv,Central Midfield,25,Viktoria Plzen,€6.00m,6000000.0
+Czech Republic,Krystof Danek,Midfielder,Unknown,LASK Linz,€7.41m,7408333.333333333
+Czech Republic,Vladimir Darida,Central Midfield,35,Hradec Kralove,€375k,375000.0
+Czech Republic,Patrik Hellebrand,Midfielder,Unknown,Gornik Zabrze,€7.41m,7408333.333333333
+Czech Republic,Adam Karabec,Attacking Midfield,22,Lyon,€8.00m,8000000.0
+Czech Republic,Ondrej Kricfaluši,Midfielder,Unknown,Banik Ostrava,€7.41m,7408333.333333333
+Czech Republic,Tomáš Ladra,Attacking Midfield,29,Viktoria Plzen,€1.30m,1300000.0
+Czech Republic,David Planka,Midfielder,Unknown,Banik Ostrava,€7.41m,7408333.333333333
+Czech Republic,Lukás Provod,Left Winger,29,Slavia Prague,€8.00m,8000000.0
+Czech Republic,Matěj Ryneš,Midfielder,Unknown,Sparta Prague,€7.41m,7408333.333333333
+Czech Republic,Lukas Sadílek,Central Midfield,26,Gornik Zabrze,€8.00m,8000000.0
+Czech Republic,Michal Sadílek,Central Midfield,26,Slavia Prague,€8.00m,8000000.0
+Czech Republic,Hugo Sochůrek,Midfielder,Unknown,Sparta Prague,€7.41m,7408333.333333333
+Czech Republic,Alexandr Sojka,Midfielder,Unknown,Viktoria Plzen,€7.41m,7408333.333333333
+Czech Republic,Tomáš Souček,Defensive Midfield,31,West Ham,€12.00m,12000000.0
+Czech Republic,Pavel Šulc,Attacking Midfield,25,Lyon,€20.00m,20000000.0
+Czech Republic,Denis Višinský,Attacking Midfield,23,Viktoria Plzen,€3.00m,3000000.0
+Czech Republic,Adam Hložek,Forward,Unknown,TSG Hoffenheim,€6.78m,6775000.0
+Czech Republic,Tomáš Chorý,Centre-Forward,31,Slavia Prague,€2.70m,2700000.0
+Czech Republic,Mojmír Chytil,Centre-Forward,27,Slavia Prague,€4.00m,4000000.0
+Czech Republic,Christophe Kabongo,Forward,Unknown,Mlada Boleslav,€6.78m,6775000.0
+Czech Republic,Jan Kliment,Centre-Forward,32,Sigma Olomouc,€400k,400000.0
+Czech Republic,Jan Kuchta,Forward,Unknown,Sparta Prague,€6.78m,6775000.0
+Czech Republic,Vasil Kušej,Forward,Unknown,Slavia Prague,€6.78m,6775000.0
+Czech Republic,Ondřej Mihálik,Forward,Unknown,Hradec Kralove,€6.78m,6775000.0
+Czech Republic,Vojtěch Patrák,Forward,Unknown,Pardubice,€6.78m,6775000.0
+Czech Republic,Václav Sejk,Forward,Unknown,Sigma Olomouc,€6.78m,6775000.0
+Czech Republic,Patrik Schick,Centre-Forward,30,Bayer Leverkusen,€20.00m,20000000.0
+Czech Republic,Matej Vydra,Forward,Unknown,Viktoria Plzen,€6.78m,6775000.0
+DR Congo,Lionel Mpasi,Goalkeeper,31,Le Havre,€400k,400000.0
+DR Congo,Timothy Fayulu,Goalkeeper,26,FC Noah,€1.00m,1000000.0
+DR Congo,Matthieu Epolo,Goalkeeper,21,Standard Liege,€5.00m,5000000.0
+DR Congo,Chancel Mbemba,Centre-Back,31,Lille,€2.50m,2500000.0
+DR Congo,Axel Tuanzebe,Centre-Back,28,Burnley,€5.00m,5000000.0
+DR Congo,Arthur Masuaku,Left-Back,32,Lens,€2.50m,2500000.0
+DR Congo,Gédéon Kalulu,Defender,Unknown,Aris Limassol,€4.52m,4522222.222222222
+DR Congo,Joris Kayembe,Left-Back,31,Genk,€2.50m,2500000.0
+DR Congo,Aaron Wan-Bissaka,Right-Back,28,West Ham United,€22.00m,22000000.0
+DR Congo,Rocky Bushiri,Centre-Back,26,Hibernian,€1.00m,1000000.0
+DR Congo,Steve Kapuadi,Centre-Back,28,Widzew Łódź,€2.50m,2500000.0
+DR Congo,Dylan Batubinsika,Centre-Back,30,AEL,€700k,700000.0
+DR Congo,Noah Sadiki,Central Midfield,21,Sunderland,€30.00m,30000000.0
+DR Congo,Charles Pickel,Defensive Midfield,29,Espanyol,€2.50m,2500000.0
+DR Congo,Edo Kayembe,Central Midfield,27,Watford,€4.00m,4000000.0
+DR Congo,Samuel Moutoussamy,Central Midfield,29,Atromitos,€1.20m,1200000.0
+DR Congo,Ngal'ayel Mukau,Defensive Midfield,21,Lille,€12.00m,12000000.0
+DR Congo,Nathanaël Mbuku,Left Winger,24,Montpellier,€2.00m,2000000.0
+DR Congo,Meschak Elia,Attacking Midfield,28,Alanyaspor,€2.00m,2000000.0
+DR Congo,Brian Cipenga,Left Winger,28,Castellón,€2.00m,2000000.0
+DR Congo,Gaël Kakuta,Midfielder,Unknown,AEL,€6.22m,6220000.0
+DR Congo,Théo Bongonda,Right Winger,30,Spartak Moscow,€4.00m,4000000.0
+DR Congo,Simon Banza,Centre-Forward,29,Al Jazira,€11.00m,11000000.0
+DR Congo,Yoane Wissa,Centre-Forward,29,Newcastle United,€30.00m,30000000.0
+DR Congo,Fiston Mayele,Centre-Forward,31,Pyramids FC,€1.80m,1800000.0
+DR Congo,Cédric Bakambu,Centre-Forward,35,Real Betis,€1.40m,1400000.0
+Ecuador,Gonzalo Valle,Goalkeeper,30,LDU Quito,€1.80m,1800000.0
+Ecuador,Moisés Ramírez,Goalkeeper,25,AE Kifisia,€800k,800000.0
+Ecuador,David Cabezas,Goalkeeper,30,Libertad FC,€500k,500000.0
+Ecuador,Hernán Galíndez,Goalkeeper,39,CA Huracán,€325k,325000.0
+Ecuador,Willian Pacho,Centre-Back,24,Paris Saint-Germain,€70.00m,70000000.0
+Ecuador,Piero Hincapié,Centre-Back,24,Arsenal FC,€50.00m,50000000.0
+Ecuador,Joel Ordóñez,Centre-Back,22,Club Brugge KV,€33.00m,33000000.0
+Ecuador,Léo Realpe,Centre-Back,25,FC Famalicão,€4.00m,4000000.0
+Ecuador,Jackson Porozo,Centre-Back,25,Club Tijuana,€2.50m,2500000.0
+Ecuador,Félix Torres,Centre-Back,29,Sport Club Internacional,€1.00m,1000000.0
+Ecuador,Pervis Estupiñán,Left-Back,28,AC Milan,€14.00m,14000000.0
+Ecuador,Yaimar Medina,Left-Back,21,KRC Genk,€4.00m,4000000.0
+Ecuador,Angelo Preciado,Right-Back,28,Clube Atlético Mineiro,€3.80m,3800000.0
+Ecuador,José Andrés Hurtado,Right-Back,24,Red Bull Bragantino,€3.00m,3000000.0
+Ecuador,Moisés Caicedo,Defensive Midfield,24,Chelsea FC,€110.00m,110000000.0
+Ecuador,Jordy Alcívar,Defensive Midfield,26,Independiente del Valle,€1.80m,1800000.0
+Ecuador,Denil Castillo,Central Midfield,22,FC Midtjylland,€5.50m,5500000.0
+Ecuador,Alan Franco,Central Midfield,27,Clube Atlético Mineiro,€4.50m,4500000.0
+Ecuador,Kendry Páez,Attacking Midfield,19,CA River Plate,€9.00m,9000000.0
+Ecuador,Pedro Vite,Attacking Midfield,24,UNAM Pumas,€5.50m,5500000.0
+Ecuador,John Mercado,Left Winger,23,AC Sparta Prague,€4.00m,4000000.0
+Ecuador,Gonzalo Plata,Right Winger,25,CR Flamengo,€8.00m,8000000.0
+Ecuador,Alan Minda,Right Winger,23,Clube Atlético Mineiro,€3.00m,3000000.0
+Ecuador,Bryan Ramírez,Right Winger,25,FC Cincinnati,€3.00m,3000000.0
+Ecuador,Elías Legendre Quiñónez,Right Winger,18,Stade Rennais FC,€1.50m,1500000.0
+Ecuador,Janner Corozo,Right Winger,30,LDU Quito,€1.20m,1200000.0
+Ecuador,Anthony Valencia,Right Winger,22,Royal Antwerp FC,€1.00m,1000000.0
+Ecuador,John Yeboah,Second Striker,25,Venezia FC,€5.00m,5000000.0
+Ecuador,Jeremy Arévalo,Centre-Forward,21,VfB Stuttgart,€7.00m,7000000.0
+Ecuador,Kevin Rodríguez,Centre-Forward,26,Union Saint-Gilloise,€5.00m,5000000.0
+Ecuador,Enner Valencia,Centre-Forward,36,CF Pachuca,€1.50m,1500000.0
+Ecuador,Jordy Caicedo,Centre-Forward,28,CA Huracán,€1.50m,1500000.0
+Egypt,Oufa Shobeir,Goalkeeper,26,Al Ahly FC,€1.20m,1200000.0
+Egypt,Mohamed Alaa,Goalkeeper,26,El Gouna FC,€1.20m,1200000.0
+Egypt,Mohamed El Shenawy,Goalkeeper,37,Al Ahly FC,€500k,500000.0
+Egypt,El Mahdi Soliman,Goalkeeper,38,Zamalek SC,€150k,150000.0
+Egypt,Mohamed Abdelmonem,Centre-Back,27,OGC Nice,€3.00m,3000000.0
+Egypt,Hossam Abdelmaguid,Centre-Back,25,Zamalek SC,€2.00m,2000000.0
+Egypt,Ramy Rabia,Centre-Back,33,Al-Ain FC,€700k,700000.0
+Egypt,Khaled Sobhi,Centre-Back,31,El Masry SC,€450k,450000.0
+Egypt,Yasser Ibrahim,Centre-Back,33,Al Ahly FC,€275k,275000.0
+Egypt,Ahmed Fatouh,Left-Back,28,Zamalek SC,€1.00m,1000000.0
+Egypt,Mohamed Hany,Right-Back,30,Al Ahly FC,€1.50m,1500000.0
+Egypt,Tarek Alaa,Right-Back,24,Zed FC,€250k,250000.0
+Egypt,Marwan Ateya,Defensive Midfield,27,Al Ahly FC,€4.00m,4000000.0
+Egypt,Mohanad Lasheen,Defensive Midfield,29,Pyramids FC,€3.00m,3000000.0
+Egypt,Hamdy Fathy,Defensive Midfield,31,Al-Wakrah SC,€1.80m,1800000.0
+Egypt,Ahmed Kouka,Defensive Midfield,24,Al Ahly FC,€1.20m,1200000.0
+Egypt,Emam Ashour,Central Midfield,28,Al Ahly FC,€4.00m,4000000.0
+Egypt,Mahmoud Saber,Central Midfield,24,Zed FC,€1.50m,1500000.0
+Egypt,Trezeguet,Left Winger,31,Al Ahly FC,€4.50m,4500000.0
+Egypt,Ibrahim Adel,Left Winger,25,FC Nordsjaelland,€3.20m,3200000.0
+Egypt,Haissem Hassan,Right Winger,24,Real Oviedo,€4.00m,4000000.0
+Egypt,Zizo,Right Winger,30,Al Ahly FC,€3.50m,3500000.0
+Egypt,Islam Issa,Right Winger,30,Cleopatra FC,€700k,700000.0
+Egypt,Omar Marmoush,Centre-Forward,27,Manchester City,€60.00m,60000000.0
+Egypt,Mostafa Mohamed,Centre-Forward,28,FC Nantes,€4.00m,4000000.0
+Egypt,Nasser Mansy,Centre-Forward,28,Zamalek SC,€1.20m,1200000.0
+England,Dean Henderson,Goalkeeper,29,Crystal Palace,€28.00m,28000000.0
+England,James Trafford,Goalkeeper,23,Manchester City,€25.00m,25000000.0
+England,Jordan Pickford,Goalkeeper,32,Everton FC,€15.00m,15000000.0
+England,Aaron Ramsdale,Goalkeeper,28,Newcastle United,€12.00m,12000000.0
+England,Jason Steele,Goalkeeper,35,Brighton & Hove Albion,€750k,750000.0
+England,Marc Guéhi,Centre-Back,25,Manchester City,€65.00m,65000000.0
+England,Ezri Konsa,Centre-Back,28,Aston Villa,€40.00m,40000000.0
+England,Fikayo Tomori,Centre-Back,28,AC Milan,€20.00m,20000000.0
+England,John Stones,Centre-Back,31,Manchester City,€15.00m,15000000.0
+England,Harry Maguire,Centre-Back,33,Manchester United,€10.00m,10000000.0
+England,Dan Burn,Centre-Back,34,Newcastle United,€5.00m,5000000.0
+England,Nico O'Reilly,Left-Back,21,Manchester City,€50.00m,50000000.0
+England,Lewis Hall,Left-Back,21,Newcastle United,€35.00m,35000000.0
+England,Djed Spence,Left-Back,25,Tottenham Hotspur,€30.00m,30000000.0
+England,Tino Livramento,Right-Back,23,Newcastle United,€40.00m,40000000.0
+England,Ben White,Right-Back,28,Arsenal FC,€30.00m,30000000.0
+England,Adam Wharton,Defensive Midfield,22,Crystal Palace,€60.00m,60000000.0
+England,James Garner,Defensive Midfield,25,Everton FC,€35.00m,35000000.0
+England,Jordan Henderson,Defensive Midfield,35,Brentford FC,€2.00m,2000000.0
+England,Declan Rice,Central Midfield,27,Arsenal FC,€120.00m,120000000.0
+England,Elliot Anderson,Central Midfield,23,Nottingham Forest,€60.00m,60000000.0
+England,Kobbie Mainoo,Central Midfield,21,Manchester United,€50.00m,50000000.0
+England,Jude Bellingham,Attacking Midfield,22,Real Madrid,€140.00m,140000000.0
+England,Cole Palmer,Attacking Midfield,24,Chelsea FC,€110.00m,110000000.0
+England,Phil Foden,Attacking Midfield,25,Manchester City,€80.00m,80000000.0
+England,Morgan Rogers,Attacking Midfield,23,Aston Villa,€80.00m,80000000.0
+England,Anthony Gordon,Left Winger,25,Newcastle United,€60.00m,60000000.0
+England,Marcus Rashford,Left Winger,28,FC Barcelona,€40.00m,40000000.0
+England,Harvey Barnes,Left Winger,28,Newcastle United,€32.00m,32000000.0
+England,Bukayo Saka,Right Winger,24,Arsenal FC,€120.00m,120000000.0
+England,Noni Madueke,Right Winger,24,Arsenal FC,€50.00m,50000000.0
+England,Jarrod Bowen,Right Winger,29,West Ham United,€35.00m,35000000.0
+England,Harry Kane,Centre-Forward,32,Bayern Munich,€65.00m,65000000.0
+England,Dominic Solanke,Centre-Forward,28,Tottenham Hotspur,€35.00m,35000000.0
+England,Dominic Calvert-Lewin,Centre-Forward,29,Leeds United,€22.00m,22000000.0
+France,Mike Maignan,Goalkeeper,30,AC Milan,€25.00m,25000000.0
+France,Robin Risser,Goalkeeper,21,Lens,€25.00m,25000000.0
+France,Brice Samba,Goalkeeper,32,Rennes,€8.00m,8000000.0
+France,Lucas Digne,Left-Back,32,Aston Villa,€8.00m,8000000.0
+France,Malo Gusto,Right-Back,23,Chelsea,€35.00m,35000000.0
+France,Lucas Hernández,Left-Back,30,Paris Saint-Germain,€20.00m,20000000.0
+France,Theo Hernández,Left-Back,28,Al Hilal,€28.00m,28000000.0
+France,Ibrahima Konaté,Centre-Back,26,Liverpool,€50.00m,50000000.0
+France,Jules Koundé,Right-Back,27,Barcelona,€65.00m,65000000.0
+France,Maxence Lacroix,Centre-Back,26,Crystal Palace,€40.00m,40000000.0
+France,William Saliba,Centre-Back,25,Arsenal,€90.00m,90000000.0
+France,Dayot Upamecano,Centre-Back,27,Bayern Munich,€70.00m,70000000.0
+France,N'Golo Kanté,Defensive Midfield,35,Fenerbahçe,€4.50m,4500000.0
+France,Manu Koné,Central Midfield,25,AS Roma,€50.00m,50000000.0
+France,Adrien Rabiot,Central Midfield,31,AC Milan,€20.00m,20000000.0
+France,Aurélien Tchouaméni,Defensive Midfield,26,Real Madrid,€75.00m,75000000.0
+France,Warren Zaïre-Emery,Central Midfield,20,Paris Saint-Germain,€60.00m,60000000.0
+France,Maghnes Akliouche,Right Winger,24,AS Monaco,€50.00m,50000000.0
+France,Bradley Barcola,Left Winger,23,Paris Saint-Germain,€70.00m,70000000.0
+France,Rayan Cherki,Attacking Midfield,22,Manchester City,€65.00m,65000000.0
+France,Ousmane Dembélé,Centre-Forward,29,Paris Saint-Germain,€100.00m,100000000.0
+France,Désiré Doué,Right Winger,20,Paris Saint-Germain,€90.00m,90000000.0
+France,Jean-Philippe Mateta,Centre-Forward,28,Crystal Palace,€35.00m,35000000.0
+France,Kylian Mbappé,Centre-Forward,27,Real Madrid,€200.00m,200000000.0
+France,Michael Olise,Right Winger,24,Bayern Munich,€140.00m,140000000.0
+France,Marcus Thuram,Centre-Forward,28,Internazionale,€50.00m,50000000.0
+Germany,Alexander Nübel,Goalkeeper,29,VfB Stuttgart,€12.00m,12000000.0
+Germany,Oliver Baumann,Goalkeeper,35,TSG 1899 Hoffenheim,€3.00m,3000000.0
+Germany,Nico Schlotterbeck,Centre-Back,26,Borussia Dortmund,€55.00m,55000000.0
+Germany,Malick Thiaw,Centre-Back,24,Newcastle United,€45.00m,45000000.0
+Germany,Jonathan Tah,Centre-Back,30,Bayern Munich,€30.00m,30000000.0
+Germany,Waldemar Anton,Centre-Back,29,Borussia Dortmund,€18.00m,18000000.0
+Germany,Antonio Rüdiger,Centre-Back,33,Real Madrid,€9.00m,9000000.0
+Germany,Nathaniel Brown,Left-Back,22,Eintracht Frankfurt,€35.00m,35000000.0
+Germany,David Raum,Left-Back,28,RB Leipzig,€22.00m,22000000.0
+Germany,Aleksandar Pavlovic,Defensive Midfield,22,Bayern Munich,€75.00m,75000000.0
+Germany,Angelo Stiller,Defensive Midfield,25,VfB Stuttgart,€45.00m,45000000.0
+Germany,Joshua Kimmich,Defensive Midfield,31,Bayern Munich,€40.00m,40000000.0
+Germany,Felix Nmecha,Central Midfield,25,Borussia Dortmund,€50.00m,50000000.0
+Germany,Leon Goretzka,Central Midfield,31,Bayern Munich,€15.00m,15000000.0
+Germany,Pascal Groß,Central Midfield,34,Brighton & Hove Albion,€3.50m,3500000.0
+Germany,Jamal Musiala,Attacking Midfield,23,Bayern Munich,€120.00m,120000000.0
+Germany,Florian Wirtz,Attacking Midfield,23,Liverpool FC,€110.00m,110000000.0
+Germany,Kevin Schade,Left Winger,24,Brentford FC,€35.00m,35000000.0
+Germany,Said El Mala,Left Winger,19,1.FC Köln,€35.00m,35000000.0
+Germany,Jamie Leweling,Right Winger,25,VfB Stuttgart,€40.00m,40000000.0
+Germany,Leroy Sané,Right Winger,30,Galatasaray,€22.00m,22000000.0
+Germany,Nick Woltemade,Centre-Forward,24,Newcastle United,€65.00m,65000000.0
+Germany,Kai Havertz,Centre-Forward,26,Arsenal FC,€50.00m,50000000.0
+Germany,Deniz Undav,Centre-Forward,29,VfB Stuttgart,€22.00m,22000000.0
+Ghana,Lawrence Ati Zigi,Goalkeeper,29,FC St. Gallen 1879,€1.50m,1500000.0
+Ghana,Joseph Anang,Goalkeeper,25,St. Patrick's Athletic,€275k,275000.0
+Ghana,Benjamin Asare,Goalkeeper,33,Hearts of Oak,€100k,100000.0
+Ghana,Kojo Peprah Oppong,Centre-Back,21,OGC Nice,€10.00m,10000000.0
+Ghana,Jonas Adjetey,Centre-Back,22,VfL Wolfsburg,€7.00m,7000000.0
+Ghana,Jerome Opoku,Centre-Back,27,Basaksehir FK,€5.00m,5000000.0
+Ghana,Alexander Djiku,Centre-Back,31,Spartak Moscow,€4.00m,4000000.0
+Ghana,Manu Duah,Centre-Back,20,San Diego FC,€2.50m,2500000.0
+Ghana,Patric Pfeiffer,Centre-Back,26,SV Darmstadt 98,€1.80m,1800000.0
+Ghana,Derrick Luckassen,Centre-Back,30,Pafos FC,€1.00m,1000000.0
+Ghana,Derrick Köhn,Left-Back,27,1.FC Union Berlin,€4.00m,4000000.0
+Ghana,Gideon Mensah,Left-Back,27,AJ Auxerre,€3.50m,3500000.0
+Ghana,Marvin Senaya,Right-Back,25,AJ Auxerre,€3.00m,3000000.0
+Ghana,Ibrahim Sulemana,Defensive Midfield,22,Cagliari Calcio,€6.00m,6000000.0
+Ghana,Elisha Owusu,Defensive Midfield,28,AJ Auxerre,€3.50m,3500000.0
+Ghana,Thomas Partey,Defensive Midfield,32,Villarreal CF,€2.50m,2500000.0
+Ghana,Caleb Yirenkyi,Central Midfield,20,FC Nordsjaelland,€6.00m,6000000.0
+Ghana,Kwasi Sibo,Central Midfield,27,Real Oviedo,€1.50m,1500000.0
+Ghana,Augustine Boakye,Attacking Midfield,25,AS Saint-Étienne,€6.00m,6000000.0
+Ghana,Kamaldeen Sulemana,Left Winger,24,Atalanta BC,€18.00m,18000000.0
+Ghana,Christopher Bonsu Baah,Left Winger,21,Al-Qadsiah FC,€12.00m,12000000.0
+Ghana,Francis Amuzu,Left Winger,26,Grêmio Foot-Ball Porto Alegrense,€7.00m,7000000.0
+Ghana,Antoine Semenyo,Right Winger,26,Manchester City,€75.00m,75000000.0
+Ghana,Abdul Fatawu,Right Winger,22,Leicester City,€24.00m,24000000.0
+Ghana,Jesurun Rak-Sakyi,Right Winger,23,Stoke City,€6.00m,6000000.0
+Ghana,Dan Agyei,Right Winger,28,Kocaelispor,€800k,800000.0
+Ghana,Ransford Königsdörffer,Centre-Forward,24,Hamburger SV,€4.00m,4000000.0
+Ghana,Prince Adu,Centre-Forward,22,FC Viktoria Plzen,€3.00m,3000000.0
+Ghana,Jordan Ayew,Centre-Forward,34,Leicester City,€1.80m,1800000.0
+Haiti,Johny Placide,Goalkeeper,38,Bastia,€150k,150000.0
+Haiti,Alexandre Pierre,Goalkeeper,25,Sochaux,€500k,500000.0
+Haiti,Josue Duverger,Goalkeeper,26,Cosmos Koblenz,-,0.0
+Haiti,Carlens Arcus,Right-Back,29,Angers,€1.80m,1800000.0
+Haiti,Wilguens Paugain,Right-Back,24,Zulte Waregem,€600k,600000.0
+Haiti,Duke Lacroix,Left-Back,32,Colorado Springs Switchbacks,€125k,125000.0
+Haiti,Martin Expérience,Left-Back,27,Nancy,€400k,400000.0
+Haiti,Jean-Kévin Duverne,Centre-Back,28,Gent,€2.00m,2000000.0
+Haiti,Ricardo Adé,Centre-Back,35,LDU Quito,€300k,300000.0
+Haiti,Hannes Delcroix,Centre-Back,27,Lugano,€2.00m,2000000.0
+Haiti,Keeto Thermoncy,Centre-Back,20,Young Boys,€25k,25000.0
+Haiti,Carl Fred Sainté,Defensive Midfield,23,El Paso Locomotive,€125k,125000.0
+Haiti,Leverton Pierre,Defensive Midfield,28,Vizela,€200k,200000.0
+Haiti,Danley Jean Jacques,Defensive Midfield,26,Philadelphia Union,€3.00m,3000000.0
+Haiti,Jean-Ricner Bellegarde,Central Midfield,27,Wolverhampton Wanderers,€16.00m,16000000.0
+Haiti,Woodensky Pierre,Defensive Midfield,21,Violette,-,0.0
+Haiti,Dominique Simon,Defensive Midfield,25,FC Tatran Prešov,€200k,200000.0
+Haiti,Don Deedson Louicius,Forward,Unknown,FC Dallas,€4.72m,4720000.0
+Haiti,Josué Casimir,Right Winger,24,Auxerre,€3.50m,3500000.0
+Haiti,Derrick Etienne,Left Winger,29,Toronto FC,€800k,800000.0
+Haiti,Ruben Providence,Left Winger,24,Almere,€300k,300000.0
+Haiti,Duckens Nazon,Centre-Forward,32,Esteghlal,€900k,900000.0
+Haiti,Frantzdy Pierrot,Centre-Forward,31,Çaykur Rizespor,€2.50m,2500000.0
+Haiti,Wilson Isidor,Centre-Forward,25,Sunderland,€18.00m,18000000.0
+Haiti,Yassin Fortuné,Centre-Forward,27,Vizela,€200k,200000.0
+Haiti,Lenny Joseph,Centre-Forward,25,Ferencváros,€2.00m,2000000.0
+Iran,Alireza Beiranvand,Goalkeeper,33,Tractor,€700k,700000.0
+Iran,Hossein Hosseini,Goalkeeper,33,Sepahan,€550k,550000.0
+Iran,Payam Niazmand,Goalkeeper,31,Persepolis,€750k,750000.0
+Iran,Mohammed Khalifeh,Goalkeeper,21,Aluminium Arak,€700k,700000.0
+Iran,Danial Eiri,Centre-Back,22,Malavan,€800k,800000.0
+Iran,Ehsan Hajsafi,Left-Back,36,Sepahan,€275k,275000.0
+Iran,Saleh Hardani,Right-Back,27,Esteghlal,€700k,700000.0
+Iran,Hossein Kanaani,Centre-Back,32,Persepolis,€1.80m,1800000.0
+Iran,Shoka Khalilzadeh,Centre-Back,37,Tractor,€100k,100000.0
+Iran,Milad Mohammadi,Left-Back,32,Persepolis,€1.00m,1000000.0
+Iran,Ali Nemati Omid Noorafkan,Centre-Back,30,Foolad,€600k,600000.0
+Iran,Ramin Rezaeian,Right-Back,36,Foolad,€300k,300000.0
+Iran,Rouzbeh Cheshmi,Defensive Midfield,32,Esteghlal,€500k,500000.0
+Iran,Saeid Ezatolahi,Defensive Midfield,29,Shabab Al-Ahli,€1.60m,1600000.0
+Iran,Mehdi Ghaedi,Midfielder,Unknown,Al-Nasr,€1.39m,1391666.6666666667
+Iran,Saman Ghoddos,Attacking Midfield,32,Kalba,€1.30m,1300000.0
+Iran,Mohammad Ghorbani,Defensive Midfield,24,Al-Wahda,€1.50m,1500000.0
+Iran,Alireza Jahanbakhsh,Right Winger,32,Dender,€600k,600000.0
+Iran,Mohammad Mohebi,Left Winger,27,Rostovv,€2.80m,2800000.0
+Iran,Amir Mohammad Razzaghinia,Central Midfield,20,Esteghlal,€800k,800000.0
+Iran,Mehdi Torabi,Left Winger,31,Tractor,€1.30m,1300000.0
+Iran,Aria Yousefi,Right-Back,24,Sepahan,€1.40m,1400000.0
+Iran,Ali Alipour,Centre-Forward,30,Persepolis,€1.50m,1500000.0
+Iran,Dennis Dargahi,Forward,Unknown,Standard Liege,€1.66m,1660000.0
+Iran,Hadi Habibinejad,Attacking Midfield,30,Chadormalou,€750k,750000.0
+Iran,Amirhossein Hosseinzadeh,Centre-Forward,25,Tractor,€1.80m,1800000.0
+Iran,Amirhossein Mahmoudi,Left Winger,19,Persepolis,€150k,150000.0
+Iran,Kasra Taheri,Centre-Forward,19,Paykan,€500k,500000.0
+Iran,Mehdi Taremi,Centre-Forward,33,Olympiacos,€2.50m,2500000.0
+Iraq,Ahmed Basil Fadhil,Goalkeeper,29,Al-Shorta SC,€450k,450000.0
+Iraq,Fahad Talib,Goalkeeper,31,Al-Talaba SC,€400k,400000.0
+Iraq,Kumel Al-Rekabe,Goalkeeper,21,Erbil SC,€250k,250000.0
+Iraq,Zaid Tahseen,Centre-Back,25,Pakhtakor Tashkent,€600k,600000.0
+Iraq,Akam Hashem,Centre-Back,27,Al-Zawraa SC,€600k,600000.0
+Iraq,Maytham Jabbar,Centre-Back,25,Al-Zawraa SC,€400k,400000.0
+Iraq,Manaf Younis,Centre-Back,29,Al-Shorta SC,€350k,350000.0
+Iraq,Frans Dhia Putros,Centre-Back,32,PERSIB Bandung,€350k,350000.0
+Iraq,Rebin Sulaka,Centre-Back,34,Port FC,€100k,100000.0
+Iraq,Merchas Doski,Left-Back,26,FC Viktoria Plzen,€1.70m,1700000.0
+Iraq,Ahmed Hasan,Left-Back,24,Al-Karma,€400k,400000.0
+Iraq,Hussein Ali,Right-Back,24,Pogon Szczecin,€300k,300000.0
+Iraq,Amir Al-Ammari,Defensive Midfield,28,Cracovia,€850k,850000.0
+Iraq,Zaid Ismail,Defensive Midfield,24,Al-Talaba SC,€400k,400000.0
+Iraq,Zidane Iqbal,Central Midfield,23,FC Utrecht U21,€1.50m,1500000.0
+Iraq,Aimar Sher,Central Midfield,23,Sarpsborg 08 FF,€1.30m,1300000.0
+Iraq,Kevin Yakob,Central Midfield,25,Aarhus GF,€600k,600000.0
+Iraq,Jussef Nasrawe,Central Midfield,19,SV Ried,€400k,400000.0
+Iraq,Ibrahim Bayesh,Attacking Midfield,26,Al-Dhafra FC,€900k,900000.0
+Iraq,Karar Nabeel,Attacking Midfield,28,Al-Zawraa SC,€300k,300000.0
+Iraq,Marko Farji,Left Winger,22,Venezia FC,€1.80m,1800000.0
+Iraq,Youssef Amyn,Left Winger,22,AEK Larnaca,€600k,600000.0
+Iraq,Ali Jasim,Left Winger,22,Al-Najma SC,€550k,550000.0
+Iraq,Hasan Abdulkareem,Right Winger,27,Al-Zawraa SC,€700k,700000.0
+Iraq,Peter Gwargis,Right Winger,25,Duhok SC,€500k,500000.0
+Iraq,Ali Al-Hamadi,Centre-Forward,24,Luton Town,€1.50m,1500000.0
+Iraq,Mohanad Ali,Centre-Forward,25,Dibba SCC,€1.40m,1400000.0
+Iraq,Aymen Hussein,Centre-Forward,30,Al-Karma,€450k,450000.0
+Iraq,Ali Yousif,Centre-Forward,30,Al-Talaba SC,€125k,125000.0
+Ivory Coast,Yahia Fofana,Goalkeeper,25,Rizespor,€5.00m,5000000.0
+Ivory Coast,Mohamed Koné,Goalkeeper,24,Charleroi,€800k,800000.0
+Ivory Coast,Alban Lafont,Goalkeeper,27,Panathinaikos,€3.00m,3000000.0
+Ivory Coast,Emmanuel Agbadou,Centre-Back,28,Beşiktaş,€18.00m,18000000.0
+Ivory Coast,Clément Akpa,Centre-Back,24,AJ Auxerre,€9.00m,9000000.0
+Ivory Coast,Ousmane Diomande,Centre-Back,22,Sporting CP,€45.00m,45000000.0
+Ivory Coast,Guela Doué,Right-Back,23,Strasbourg,€18.00m,18000000.0
+Ivory Coast,Ghislain Konan,Left-Back,30,Gil Vicente,€3.00m,3000000.0
+Ivory Coast,Odilon Kossounou,Centre-Back,25,Atalanta,€18.00m,18000000.0
+Ivory Coast,Evan Ndicka,Centre-Back,26,AS Roma,€35.00m,35000000.0
+Ivory Coast,Wilfried Singo,Centre-Back,25,Galatasaray,€25.00m,25000000.0
+Ivory Coast,Seko Fofana,Central Midfield,31,Porto,€8.00m,8000000.0
+Ivory Coast,Parfait Guiagon,Left Winger,25,Charleroi,€5.00m,5000000.0
+Ivory Coast,Franck Kessié,Central Midfield,29,Al Ahli,€12.00m,12000000.0
+Ivory Coast,Christ Inao Oulaï,Central Midfield,20,Trabzonspor,€17.00m,17000000.0
+Ivory Coast,Ibrahim Sangaré,Defensive Midfield,28,Nottingham Forest,€22.00m,22000000.0
+Ivory Coast,Jean Michaël Seri,Defensive Midfield,34,NK Maribor,€100k,100000.0
+Ivory Coast,Simon Adingra,Left Winger,24,AS Monaco,€25.00m,25000000.0
+Ivory Coast,Ange-Yoan Bonny,Centre-Forward,22,Internazionale,€35.00m,35000000.0
+Ivory Coast,Amad Diallo,Right Winger,23,Manchester United,€50.00m,50000000.0
+Ivory Coast,Oumar Diakité,Centre-Forward,22,Cercle Brugge,€5.00m,5000000.0
+Ivory Coast,Yan Diomande,Left Winger,19,RB Leipzig,€75.00m,75000000.0
+Ivory Coast,Evann Guessand,Right Winger,24,Aston Villa,€28.00m,28000000.0
+Ivory Coast,Nicolas Pépé,Right Winger,30,Villarreal,€6.00m,6000000.0
+Ivory Coast,Bazoumana Touré,Left Winger,20,Hoffenheim,€35.00m,35000000.0
+Ivory Coast,Elye Wahi,Centre-Forward,23,Nice,€12.00m,12000000.0
+Japan,Zion Suzuki,Goalkeeper,23,Parma,€20.00m,20000000.0
+Japan,Keisuke Osako,Goalkeeper,26,Sanfrecce Hiroshima,€2.00m,2000000.0
+Japan,Tomoki Hayakawa,Goalkeeper,27,Kashima Antlers,€1.50m,1500000.0
+Japan,Yūto Nagatomo,Left-Back,39,FC Tokyo,€100k,100000.0
+Japan,Shogo Taniguchi,Centre-Back,34,Sint-Truiden,€800k,800000.0
+Japan,Ko Itakura,Centre-Back,29,Ajax,€10.00m,10000000.0
+Japan,Tsuyoshi Watanabe,Centre-Back,29,Feyenoord,€10.00m,10000000.0
+Japan,Takehiro Tomiyasu,Right-Back,27,Ajax,€8.00m,8000000.0
+Japan,Hiroki Ito,Centre-Back,27,Bayern Munich,€18.00m,18000000.0
+Japan,Ayumu Seko,Defensive Midfield,25,Le Havre,€5.00m,5000000.0
+Japan,Yukinari Sugawara,Right-Back,25,Werder Bremen,€7.50m,7500000.0
+Japan,Junnosuke Suzuki,Centre-Back,22,Copenhagen,€2.00m,2000000.0
+Japan,Wataru Endo,Defensive Midfield,33,Liverpool,€5.00m,5000000.0
+Japan,Junya Ito,Right Winger,33,Genk,€3.50m,3500000.0
+Japan,Daichi Kamada,Attacking Midfield,29,Crystal Palace,€12.00m,12000000.0
+Japan,Ritsu Doan,Right Winger,27,Eintracht Frankfurt,€20.00m,20000000.0
+Japan,Ao Tanaka,Central Midfield,27,Leeds United,€10.00m,10000000.0
+Japan,Keito Nakamura,Left Winger,25,Reims,€9.00m,9000000.0
+Japan,Kaishu Sano,Defensive Midfield,25,Mainz,€25.00m,25000000.0
+Japan,Takefusa Kubo,Right Winger,24,Real Sociedad,€30.00m,30000000.0
+Japan,Yuito Suzuki,Second Striker,24,Freiburg,€18.00m,18000000.0
+Japan,Koki Ogawa,Centre-Forward,28,NEC Nijmegen,€2.50m,2500000.0
+Japan,Daizen Maeda,Left Winger,28,Celtic,€13.00m,13000000.0
+Japan,Ayase Ueda,Centre-Forward,27,Feyenoord,€15.00m,15000000.0
+Japan,Kento Shiogai,Centre-Forward,21,VfL Wolfsburg,€8.00m,8000000.0
+Japan,Keisuke Goto,Centre-Forward,20,Sint-Truiden,€8.00m,8000000.0
+Jordan,Yazid Abulaila,Goalkeeper,33,Al-Hussein,€300k,300000.0
+Jordan,Abdallah Al-Fakhouri,Goalkeeper,26,Al-Wehdat,€250k,250000.0
+Jordan,Ahmad Al-Juiadi,Goalkeeper,Unknown,Shabab Al-Ordon,€183k,183333.33333333334
+Jordan,Nour Bani Attiah,Goalkeeper,Unknown,Al-Faisaly,€183k,183333.33333333334
+Jordan,Mohammad Abualnadi,Centre-Back,25,Selangor,€225k,225000.0
+Jordan,Yousef Abu Al-Jazar,Centre-Back,26,Al-Hussein,€275k,275000.0
+Jordan,Husam Abu Dahab,Centre-Back,26,Al-Faisaly,€350k,350000.0
+Jordan,Mohammed Abu Hashish,Defender,Unknown,Al-Karma,€389k,388888.8888888889
+Jordan,Mohannad Abu Taha,Left-Back,23,Al-Quwa Al-Jawiya,€450k,450000.0
+Jordan,Yazan Al-Arab,Centre-Back,30,FC Seoul,€900k,900000.0
+Jordan,Saed Al-Rosna,Defender,Unknown,Al-Hussein,€389k,388888.8888888889
+Jordan,Ahmad Assaf,Right Midfield,26,Al-Hussein,€50k,50000.0
+Jordan,Anas Badawi,Defender,Unknown,Al-Faisaly,€389k,388888.8888888889
+Jordan,Abdallah Nasib,Centre-Back,32,Al-Zawraa,€500k,500000.0
+Jordan,Ehsan Haddad,Defender,Unknown,Al-Hussein,€389k,388888.8888888889
+Jordan,Saleem Obaid,Centre-Back,34,Al-Hussein,€100k,100000.0
+Jordan,Mohammad Abu Taha,Left-Back,23,Al-Quwa Al-Jawiya,€450k,450000.0
+Jordan,Mohammed Al-Dawoud,Central Midfield,33,Al-Wehdat,€150k,150000.0
+Jordan,Nizar Al-Rashdan,Defensive Midfield,27,Qatar SC,€600k,600000.0
+Jordan,Noor Al-Rawabdeh,Central Midfield,29,Selangor,€450k,450000.0
+Jordan,Rajaei Ayed,Midfielder,Unknown,Al-Hussein,€952k,952083.3333333334
+Jordan,Amer Jamous,Central Midfield,23,Al-Zawraa,€450k,450000.0
+Jordan,Yousef Qashi,Central Midfield,21,Al-Hussein,-,0.0
+Jordan,Ibrahim Sadeh,Midfielder,Unknown,Al-Karma,€952k,952083.3333333334
+Jordan,Mohammed Abu Zraiq,Forward,Unknown,Raja Casablanca,€300k,300000.0
+Jordan,Mousa Al-Tamari,Forward,Unknown,Rennes,€300k,300000.0
+Jordan,Ali Azaizeh,Right Winger,22,Al-Shabab,€200k,200000.0
+Jordan,Odeh Al-Fakhouri,Goalkeeper,26,Pyramids,€250k,250000.0
+Jordan,Ali Olwan,Forward,Unknown,Al-Sailiaya,€300k,300000.0
+Jordan,Ibrahim Sabra,Centre-Forward,20,Lokomotiva Zagreb,€400k,400000.0
+Mexico,Álex Padilla,Goalkeeper,Unknown,Athletic Club,€4.50m,4500000.0
+Mexico,Antonio Rodríguez,Goalkeeper,Unknown,Tijuana,€4.50m,4500000.0
+Mexico,Carlos Acevedo,Goalkeeper,30,Santos Laguna,€3.00m,3000000.0
+Mexico,Carlos Moreno,Goalkeeper,Unknown,Pachuca,€4.50m,4500000.0
+Mexico,Guillermo Ochoa,Goalkeeper,Unknown,AEL Limassol,€4.50m,4500000.0
+Mexico,Raúl Rangel,Goalkeeper,26,Chivas,€6.00m,6000000.0
+Mexico,Bryan González,Centre-Forward,23,Chivas,€15.00m,15000000.0
+Mexico,César Montes,Defender,Unknown,Lokomotiv Moscow,€4.00m,4000000.0
+Mexico,Edson Álvarez,Defender,Unknown,Fenerbahçe,€4.00m,4000000.0
+Mexico,Eduardo Águila,Defender,Unknown,Atlético de San Luis,€4.00m,4000000.0
+Mexico,Everardo López,Defender,Unknown,Toluca,€4.00m,4000000.0
+Mexico,Israel Reyes,Centre-Back,25,América,€5.00m,5000000.0
+Mexico,Jesús Angulo,Defender,Unknown,Tigres,€4.00m,4000000.0
+Mexico,Jesús Gallardo,Left-Back,31,Toluca,€3.00m,3000000.0
+Mexico,Jesús Gómez,Defender,Unknown,Tijuana,€4.00m,4000000.0
+Mexico,Johan Vásquez,Defender,Unknown,Genoa,€4.00m,4000000.0
+Mexico,Jorge Sánchez,Defender,Unknown,PAOK,€4.00m,4000000.0
+Mexico,Julián Araujo,Defender,Unknown,Celtic,€4.00m,4000000.0
+Mexico,Luis Rey,Defender,Unknown,Puebla,€4.00m,4000000.0
+Mexico,Mateo Chávez,Defender,Unknown,AZ Alkmaar,€4.00m,4000000.0
+Mexico,Ramón Juárez,Defender,Unknown,América,€4.00m,4000000.0
+Mexico,Richard Ledezma,Defender,Unknown,Chivas,€4.00m,4000000.0
+Mexico,Víctor Guzmán,Defender,Unknown,Monterrey,€4.00m,4000000.0
+Mexico,Alexei Domínguez,Midfielder,Unknown,Pachuca,€7.67m,7666666.666666667
+Mexico,Alexis Gutiérrez,Attacking Midfield,22,America,€5.50m,5500000.0
+Mexico,Álvaro Fidalgo,Midfielder,Unknown,Real Betis,€7.67m,7666666.666666667
+Mexico,Brian Gutiérrez,Attacking Midfield,22,Chivas,€5.50m,5500000.0
+Mexico,Carlos Rodríguez,Midfielder,Unknown,Cruz Azul,€7.67m,7666666.666666667
+Mexico,Denzell Garcia,Midfielder,Unknown,FC Juarez,€7.67m,7666666.666666667
+Mexico,Diego Lainez,Midfielder,Unknown,Tigres,€7.67m,7666666.666666667
+Mexico,Efrain Álvarez,Midfielder,Unknown,Chivas,€7.67m,7666666.666666667
+Mexico,Elias Montiel,Midfielder,Unknown,Pachuca,€7.67m,7666666.666666667
+Mexico,Erick Sánchez,Midfielder,Unknown,America,€7.67m,7666666.666666667
+Mexico,Erik Lira,Defensive Midfield,26,Cruz Azul,€12.00m,12000000.0
+Mexico,Gilberto Mora,Attacking Midfield,17,Tijuana,€10.00m,10000000.0
+Mexico,Isaías Violante,Midfielder,Unknown,America,€7.67m,7666666.666666667
+Mexico,Jeremy Márquez,Midfielder,Unknown,Cruz Azul,€7.67m,7666666.666666667
+Mexico,Jordan Carrillo,Midfielder,Unknown,Pumas,€7.67m,7666666.666666667
+Mexico,Jorge Ruvalcaba,Midfielder,Unknown,NY Red Bulls,€7.67m,7666666.666666667
+Mexico,Kevin Castañeda,Midfielder,Unknown,Tijuana,€7.67m,7666666.666666667
+Mexico,Luis Chávez,Midfielder,Unknown,Dinamo Moscu,€7.67m,7666666.666666667
+Mexico,Luis Romo,Defensive Midfield,30,Chivas,€3.50m,3500000.0
+Mexico,Marcel Ruiz,Midfielder,Unknown,Toluca,€7.67m,7666666.666666667
+Mexico,Obed Vargas,Midfielder,Unknown,Atlético de Madrid,€7.67m,7666666.666666667
+Mexico,Orbelín Pineda,Midfielder,Unknown,AEK,€7.67m,7666666.666666667
+Mexico,Jesús Angulo,Midfielder,Unknown,Toluca,€7.67m,7666666.666666667
+Mexico,Alexis Vega,Left Winger,28,Toluca,€9.00m,9000000.0
+Mexico,Armando González,Centre-Forward,23,Chivas,€15.00m,15000000.0
+Mexico,César Huerta,Forward,Unknown,Anderlecht,€8.40m,8400000.0
+Mexico,Germán Berterame,Forward,Unknown,Inter Miami,€8.40m,8400000.0
+Mexico,Guillermo Martínez,Centre-Forward,31,Pumas,€1.80m,1800000.0
+Mexico,Julián Quiñones,Forward,Unknown,Al-Qadisiyah,€8.40m,8400000.0
+Mexico,Raúl Jiménez,Forward,Unknown,Fulham,€8.40m,8400000.0
+Mexico,Roberto Alvarado,Right Winger,27,Chivas,€6.00m,6000000.0
+Mexico,Santiago Giménez,Forward,Unknown,Milan,€8.40m,8400000.0
+Morocco,Yassine Bounou,Goalkeeper,35,Al-Hilal SFC,€3.50m,3500000.0
+Morocco,El Mehdi Benabid,Goalkeeper,28,Wydad Casablanca,€1.50m,1500000.0
+Morocco,El Mehdi Al Harrar,Goalkeeper,25,Raja Club Athletic,€1.00m,1000000.0
+Morocco,Chadi Riad,Centre-Back,22,Crystal Palace,€12.00m,12000000.0
+Morocco,Issa Diop,Centre-Back,29,Fulham FC,€10.00m,10000000.0
+Morocco,Abdelhamid Ait Boudlal,Centre-Back,20,Stade Rennais FC,€10.00m,10000000.0
+Morocco,Redouane Halhal,Centre-Back,23,KV Mechelen,€3.00m,3000000.0
+Morocco,Ismaël Baouf,Centre-Back,19,SC Cambuur Leeuwarden,€2.50m,2500000.0
+Morocco,Souffian El Karouani,Left-Back,25,FC Utrecht,€15.00m,15000000.0
+Morocco,Anass Salah-Eddine,Left-Back,24,PSV Eindhoven,€12.00m,12000000.0
+Morocco,Achraf Hakimi,Right-Back,27,Paris Saint-Germain,€80.00m,80000000.0
+Morocco,Noussair Mazraoui,Right-Back,28,Manchester United,€20.00m,20000000.0
+Morocco,Zakaria El Ouahdi,Right-Back,24,KRC Genk,€15.00m,15000000.0
+Morocco,Oussama Targhalline,Defensive Midfield,24,Feyenoord Rotterdam,€12.00m,12000000.0
+Morocco,Mohamed Rabie Hrimat,Defensive Midfield,31,AS FAR Rabat,€1.50m,1500000.0
+Morocco,Neil El Aynaoui,Central Midfield,24,AS Roma,€20.00m,20000000.0
+Morocco,Samir El Mourabet,Central Midfield,20,RC Strasbourg Alsace,€18.00m,18000000.0
+Morocco,Azzedine Ounahi,Central Midfield,26,Girona FC,€10.00m,10000000.0
+Morocco,Ismael Saibari,Attacking Midfield,25,PSV Eindhoven,€32.00m,32000000.0
+Morocco,Bilal El Khannouss,Attacking Midfield,22,VfB Stuttgart,€32.00m,32000000.0
+Morocco,Rayane Bounida,Attacking Midfield,20,Ajax Amsterdam,€5.00m,5000000.0
+Morocco,Abde Ezzalzouli,Left Winger,24,Real Betis Balompié,€30.00m,30000000.0
+Morocco,Amine Adli,Left Winger,26,AFC Bournemouth,€20.00m,20000000.0
+Morocco,Soufiane Rahimi,Left Winger,29,Al-Ain FC,€6.00m,6000000.0
+Morocco,Brahim Díaz,Right Winger,26,Real Madrid,€35.00m,35000000.0
+Morocco,Chemsdine Talbi,Right Winger,21,Sunderland AFC,€25.00m,25000000.0
+Morocco,Gessime Yassine,Right Winger,20,RC Strasbourg Alsace,€10.00m,10000000.0
+Morocco,Yassir Zabiri,Centre-Forward,21,Stade Rennais FC,€9.00m,9000000.0
+Morocco,Ayoub El Kaabi,Centre-Forward,32,Olympiacos Piraeus,€5.00m,5000000.0
+Netherlands,Bart Verbruggen,Goalkeeper,23,Brighton & Hove Albion,€40.00m,40000000.0
+Netherlands,Mark Flekken,Goalkeeper,32,Bayer 04 Leverkusen,€8.00m,8000000.0
+Netherlands,Justin Bijlow,Goalkeeper,28,Genoa CFC,€4.00m,4000000.0
+Netherlands,Micky van de Ven,Centre-Back,25,Tottenham Hotspur,€65.00m,65000000.0
+Netherlands,Jan Paul van Hecke,Centre-Back,25,Brighton & Hove Albion,€35.00m,35000000.0
+Netherlands,Virgil van Dijk,Centre-Back,34,Liverpool FC,€18.00m,18000000.0
+Netherlands,Nathan Aké,Centre-Back,31,Manchester City,€15.00m,15000000.0
+Netherlands,Stefan de Vrij,Centre-Back,34,Inter Milan,€3.50m,3500000.0
+Netherlands,Jorrel Hato,Left-Back,20,Chelsea FC,€35.00m,35000000.0
+Netherlands,Jeremie Frimpong,Right-Back,25,Liverpool FC,€35.00m,35000000.0
+Netherlands,Denzel Dumfries,Right-Back,30,Inter Milan,€25.00m,25000000.0
+Netherlands,Lutsharel Geertruida,Right-Back,25,Sunderland AFC,€20.00m,20000000.0
+Netherlands,Ryan Gravenberch,Defensive Midfield,24,Liverpool FC,€90.00m,90000000.0
+Netherlands,Jerdy Schouten,Defensive Midfield,29,PSV Eindhoven,€22.00m,22000000.0
+Netherlands,Teun Koopmeiners,Defensive Midfield,28,Juventus FC,€20.00m,20000000.0
+Netherlands,Tijjani Reijnders,Central Midfield,27,Manchester City,€60.00m,60000000.0
+Netherlands,Kees Smit,Central Midfield,20,AZ Alkmaar,€25.00m,25000000.0
+Netherlands,Quinten Timber,Central Midfield,24,Olympique Marseille,€25.00m,25000000.0
+Netherlands,Luciano Valente,Central Midfield,22,Feyenoord Rotterdam,€18.00m,18000000.0
+Netherlands,Xavi Simons,Attacking Midfield,23,Tottenham Hotspur,€50.00m,50000000.0
+Netherlands,Cody Gakpo,Left Winger,27,Liverpool FC,€65.00m,65000000.0
+Netherlands,Noa Lang,Left Winger,26,Galatasaray,€25.00m,25000000.0
+Netherlands,Donyell Malen,Centre-Forward,27,AS Roma,€35.00m,35000000.0
+Netherlands,Brian Brobbey,Centre-Forward,24,Sunderland AFC,€25.00m,25000000.0
+Netherlands,Wout Weghorst,Centre-Forward,33,Ajax Amsterdam,€2.50m,2500000.0
+New Zealand,Max Crocombe,Goalkeeper,32,Millwall,€1.00m,1000000.0
+New Zealand,Alex Paulsen,Goalkeeper,23,Lechia Gdańsk,€750k,750000.0
+New Zealand,Michael Woud,Goalkeeper,27,Auckland FC,€300k,300000.0
+New Zealand,Tim Payne,Right-Back,32,Wellington Phoenix,€400k,400000.0
+New Zealand,Francis De Vries,Left-Back,31,Auckland FC,€600k,600000.0
+New Zealand,Tyler Bindon,Centre-Back,21,Nottingham Forest,€1.50m,1500000.0
+New Zealand,Michael Boxall,Centre-Back,37,Minnesota United,€150k,150000.0
+New Zealand,Liberato Cacace,Left-Back,25,Wrexham,€3.00m,3000000.0
+New Zealand,Nando Pijnaker,Centre-Back,27,Auckland FC,€400k,400000.0
+New Zealand,Finn Surman,Centre-Back,22,Portland Timbers,€1.50m,1500000.0
+New Zealand,Callan Elliot,Right-Back,26,Auckland FC,€375k,375000.0
+New Zealand,Tommy Smith,Centre-Back,36,Braintree Town,€100k,100000.0
+New Zealand,Joe Bell,Defensive Midfield,27,Viking FK,€3.00m,3000000.0
+New Zealand,Matt Garbett,Central Midfield,24,Peterborough United,€450k,450000.0
+New Zealand,Marko Stamenic,Central Midfield,24,Swansea City,€3.00m,3000000.0
+New Zealand,Sarpreet Singh,Attacking Midfield,27,Wellington Phoenix,€500k,500000.0
+New Zealand,Alex Rufer,Defensive Midfield,29,Wellington Phoenix,€600k,600000.0
+New Zealand,Ryan Thomas,Defensive Midfield,31,PEC Zwolle,€700k,700000.0
+New Zealand,Chris Wood,Centre-Forward,34,Nottingham Forest,€6.00m,6000000.0
+New Zealand,Eli Just,Right Winger,26,Motherwell,€2.50m,2500000.0
+New Zealand,Kosta Barbarouses,Centre-Forward,36,Western Sydney Wanderers,€325k,325000.0
+New Zealand,Ben Waine,Centre-Forward,24,Port Vale,€400k,400000.0
+New Zealand,Ben Old,Left-Back,23,Saint-Étienne,€1.20m,1200000.0
+New Zealand,Callum McCowatt,Attacking Midfield,27,Silkeborg IF,€2.00m,2000000.0
+New Zealand,Jesse Randall,Left Winger,23,Auckland FC,€600k,600000.0
+New Zealand,Lachlan Bayliss,Central Midfield,23,Newcastle Jets,€350k,350000.0
+Norway,Egil Selvik,Goalkeeper,28,Watford FC,€1.30m,1300000.0
+Norway,Ørjan Nyland,Goalkeeper,35,Sevilla FC,€900k,900000.0
+Norway,Viljar Myhra,Goalkeeper,29,Odense Boldklub,€800k,800000.0
+Norway,Kristoffer Ajer,Centre-Back,28,Brentford FC,€18.00m,18000000.0
+Norway,Torbjørn Heggem,Centre-Back,27,Bologna FC 1909,€14.00m,14000000.0
+Norway,Leo Østigård,Centre-Back,26,Genoa CFC,€10.00m,10000000.0
+Norway,Odin Bjørtuft,Centre-Back,27,FK Bodø/Glimt,€4.50m,4500000.0
+Norway,Henrik Falchener,Centre-Back,23,Viking FK,€4.00m,4000000.0
+Norway,David Møller Wolfe,Left-Back,24,Wolverhampton Wanderers,€10.00m,10000000.0
+Norway,Fredrik Bjørkan,Left-Back,27,FK Bodø/Glimt,€3.50m,3500000.0
+Norway,Julian Ryerson,Right-Back,28,Borussia Dortmund,€25.00m,25000000.0
+Norway,Marcus Pedersen,Right-Back,25,Torino FC,€3.50m,3500000.0
+Norway,Sander Berge,Defensive Midfield,28,Fulham FC,€25.00m,25000000.0
+Norway,Patrick Berg,Defensive Midfield,28,FK Bodø/Glimt,€8.00m,8000000.0
+Norway,Kristian Thorstvedt,Central Midfield,27,US Sassuolo,€10.00m,10000000.0
+Norway,Felix Horn Myhre,Central Midfield,27,SK Brann,€3.50m,3500000.0
+Norway,Morten Thorsby,Central Midfield,30,US Cremonese,€3.00m,3000000.0
+Norway,Antonio Nusa,Left Winger,21,RB Leipzig,€32.00m,32000000.0
+Norway,Andreas Schjelderup,Left Winger,21,SL Benfica,€20.00m,20000000.0
+Norway,Jens Petter Hauge,Left Winger,26,FK Bodø/Glimt,€12.00m,12000000.0
+Norway,Oscar Bobb,Right Winger,22,Fulham FC,€30.00m,30000000.0
+Norway,Erling Haaland,Centre-Forward,25,Manchester City,€200.00m,200000000.0
+Norway,Jørgen Strand Larsen,Centre-Forward,26,Crystal Palace,€45.00m,45000000.0
+Norway,Alexander Sørloth,Centre-Forward,30,Atlético de Madrid,€20.00m,20000000.0
+Panama,Orlando Mosquera,Goalkeeper,31,Al-Fayha FC,€650k,650000.0
+Panama,César Samudio,Goalkeeper,32,CD Marathón,€300k,300000.0
+Panama,Luis Mejía,Goalkeeper,35,Club Nacional,€250k,250000.0
+Panama,José Córdoba,Centre-Back,24,Norwich City,€4.50m,4500000.0
+Panama,Andrés Andrade,Centre-Back,27,LASK,€2.00m,2000000.0
+Panama,Jiovany Ramos,Centre-Back,29,Academia Puerto Cabello,€400k,400000.0
+Panama,Roderick Miller,Centre-Back,34,Turan-Tovuz IK,€200k,200000.0
+Panama,Martín Krug,Centre-Back,19,Atlético Levante UD,€50k,50000.0
+Panama,Jorge Gutiérrez,Left-Back,27,Deportivo La Guaira,€750k,750000.0
+Panama,Éric Davis,Left-Back,35,CD Plaza Amador,€50k,50000.0
+Panama,Amir Murillo,Right-Back,30,Besiktas JK,€8.00m,8000000.0
+Panama,César Blackman,Right-Back,28,Slovan Bratislava,€2.50m,2500000.0
+Panama,Cristian Martínez,Defensive Midfield,29,Ironi Kiryat Shmona,€750k,750000.0
+Panama,Carlos Harvey,Defensive Midfield,26,Minnesota United FC,€600k,600000.0
+Panama,Aníbal Godoy,Defensive Midfield,36,San Diego FC,€100k,100000.0
+Panama,Adalberto Carrasquilla,Central Midfield,27,UNAM Pumas,€4.00m,4000000.0
+Panama,José Luis Rodríguez,Left Winger,27,FC Juárez,€2.50m,2500000.0
+Panama,Ismael Díaz,Left Winger,29,Club León FC,€1.80m,1800000.0
+Panama,Yoel Bárcenas,Right Winger,32,Mazatlán FC,€700k,700000.0
+Panama,César Yanis,Right Winger,30,CD Cobresal,€350k,350000.0
+Panama,Kadir Barría,Centre-Forward,18,Botafogo de Futebol e Regatas,€1.00m,1000000.0
+Panama,José Fajardo,Centre-Forward,32,CD Universidad Católica,€600k,600000.0
+Panama,Cecilio Waterman,Centre-Forward,35,Universidad de Concepción,€350k,350000.0
+Paraguay,Roberto Fernández,Goalkeeper,38,Cerro Porteño,€100k,100000.0
+Paraguay,Orlando Gill,Goalkeeper,25,San Lorenzo,€5.00m,5000000.0
+Paraguay,Gastón Olveira,Goalkeeper,33,Olimpia,€500k,500000.0
+Paraguay,Carlos Coronel,Goalkeeper,Unknown,Sao Paulo,€1.87m,1866666.6666666667
+Paraguay,Santiago Rojas,Goalkeeper,Unknown,Nacional,€1.87m,1866666.6666666667
+Paraguay,Juan Espínola,Goalkeeper,Unknown,Barracas Central,€1.87m,1866666.6666666667
+Paraguay,Gustavo Gómez,Centre-Back,33,Palmeiras,€4.00m,4000000.0
+Paraguay,Júnior Alonso,Centre-Back,33,Atletico Mineiro,€2.00m,2000000.0
+Paraguay,Fabián Balbuena,Centre-Back,34,Gremio,€1.20m,1200000.0
+Paraguay,Omar Alderete,Centre-Back,29,Sunderland,€15.00m,15000000.0
+Paraguay,Juan Caceres,Right-Back,25,Dynamo Moscow,€4.00m,4000000.0
+Paraguay,Blas Riveros,Defender,Unknown,Cerro Porteno,€3.36m,3355555.5555555555
+Paraguay,Alan Benitez,Right-Back,32,Libertad,€300k,300000.0
+Paraguay,Agustin Sandez,Defender,Unknown,Rosario Central,€3.36m,3355555.5555555555
+Paraguay,Mateo Gamarra,Defender,Unknown,Cruzeiro,€3.36m,3355555.5555555555
+Paraguay,Saul Salcedo,Defender,Unknown,Newell's Old Boys,€3.36m,3355555.5555555555
+Paraguay,Jose Canale,Centre-Back,29,Lanus,€1.80m,1800000.0
+Paraguay,Diego León,Defender,Unknown,Manchester United,€3.36m,3355555.5555555555
+Paraguay,Alexandro Maidana,Left-Back,20,Talleres,€1.50m,1500000.0
+Paraguay,Alcides Benitez,Right-Back,32,Belgrano,€300k,300000.0
+Paraguay,Ronaldo Dejesus,Defender,Unknown,Lanus,€3.36m,3355555.5555555555
+Paraguay,Alan Nuñez,Defender,Unknown,Nacional,€3.36m,3355555.5555555555
+Paraguay,Miguel Almirón,Right Winger,32,Atlanta United,€9.00m,9000000.0
+Paraguay,Mathías Villasanti,Midfielder,Unknown,Gremio,€9.21m,9205555.555555556
+Paraguay,Kaku,Midfielder,Unknown,Al Ain,€9.21m,9205555.555555556
+Paraguay,Andrés Cubas,Midfielder,Unknown,Vancouver Whitecaps,€9.21m,9205555.555555556
+Paraguay,Ramón Sosa,Second Striker,26,Palmeiras,€10.00m,10000000.0
+Paraguay,Diego Gómez,Central Midfield,23,Brighton & Hove Albion,€25.00m,25000000.0
+Paraguay,Damián Bobadilla,Central Midfield,24,Sao Paulo,€5.00m,5000000.0
+Paraguay,Braian Ojeda,Defensive Midfield,25,Orlando City,€3.50m,3500000.0
+Paraguay,Matías Galarza,Central Midfield,24,Atlanta United,€3.00m,3000000.0
+Paraguay,Robert Piris Da Motta,Midfielder,Unknown,Cerro Porteno,€9.21m,9205555.555555556
+Paraguay,Alvaro Campuzano,Midfielder,Unknown,Libertad,€9.21m,9205555.555555556
+Paraguay,Diego Gonzalez,Midfielder,Unknown,Atlas,€9.21m,9205555.555555556
+Paraguay,Hugo Cuenca,Midfielder,Unknown,Burgos,€9.21m,9205555.555555556
+Paraguay,Mauricio Magalhaes,Attacking Midfield,24,Palmeiras,€14.00m,14000000.0
+Paraguay,Lucas Romero,Defensive Midfield,23,Universidad de Chile,€350k,350000.0
+Paraguay,Enso González,Midfielder,Unknown,Wolverhampton Wanderers,€9.21m,9205555.555555556
+Paraguay,Ruben Lezcano,Midfielder,Unknown,Olimpia,€9.21m,9205555.555555556
+Paraguay,Oscar Romero,Defensive Midfield,23,Huracan,€350k,350000.0
+Paraguay,Ángel Romero,Defensive Midfield,23,Boca Juniors,€350k,350000.0
+Paraguay,Antonio Sanabria,Centre-Forward,30,Cremonese,€2.00m,2000000.0
+Paraguay,Julio Enciso,Attacking Midfield,22,Strasbourg,€22.00m,22000000.0
+Paraguay,Gabriel Avalos,Centre-Forward,35,Independiente,€800k,800000.0
+Paraguay,Carlos Gonzalez,Forward,Unknown,Independiente del Valle,€3.95m,3950000.0
+Paraguay,Alex Arce,Centre-Forward,30,Independiente Rivadavia,€3.00m,3000000.0
+Paraguay,Adam Bareiro,Forward,Unknown,Boca Juniors,€3.95m,3950000.0
+Paraguay,Lorenzo Melgarejo,Forward,Unknown,Libertad,€3.95m,3950000.0
+Paraguay,Isidro Pitta,Forward,Unknown,Red Bull Bragantino,€3.95m,3950000.0
+Paraguay,Ronaldo Martinez,Forward,Unknown,Talleres,€3.95m,3950000.0
+Paraguay,Gustavo Caballero,Left Winger,24,Portsmouth,€1.00m,1000000.0
+Paraguay,Robert Morales,Forward,Unknown,UNAM,€3.95m,3950000.0
+Paraguay,Adrian Alcaraz,Forward,Unknown,Olimpia,€3.95m,3950000.0
+Paraguay,Rodney Redes,Forward,Unknown,LDU Quito,€3.95m,3950000.0
+Portugal,Diogo Costa,Goalkeeper,26,Porto,€40.00m,40000000.0
+Portugal,José Sá,Goalkeeper,33,Wolverhampton Wanderers,€5.00m,5000000.0
+Portugal,Rui Silva,Goalkeeper,32,Sporting Lisbon,€7.00m,7000000.0
+Portugal,Ricardo Velho,Goalkeeper,27,Gençlerbirliği,€2.50m,2500000.0
+Portugal,Rúben Dias,Centre-Back,29,Manchester City,€60.00m,60000000.0
+Portugal,João Cancelo,Right-Back,31,Barcelona,€9.00m,9000000.0
+Portugal,Diogo Dalot,Right-Back,27,Manchester United,€30.00m,30000000.0
+Portugal,Nuno Mendes,Left-Back,23,Paris Saint-Germain,€75.00m,75000000.0
+Portugal,Nélson Semedo,Right-Back,32,Fenerbahce,€7.00m,7000000.0
+Portugal,Matheus Nunes,Right-Back,27,Manchester City,€45.00m,45000000.0
+Portugal,Gonçalo Inacio,Centre-Back,24,Sporting Lisbon,€40.00m,40000000.0
+Portugal,Renato Veiga,Centre-Back,22,Villarreal,€25.00m,25000000.0
+Portugal,Tomás Araújo,Centre-Back,24,Benfica,€28.00m,28000000.0
+Portugal,Bruno Fernandes,Attacking Midfield,31,Manchester United,€40.00m,40000000.0
+Portugal,Bernardo Silva,Attacking Midfield,31,Manchester City,€27.00m,27000000.0
+Portugal,Vitinha,Defensive Midfield,26,PSG,€110.00m,110000000.0
+Portugal,João Neves,Central Midfield,21,PSG,€110.00m,110000000.0
+Portugal,Rúben Neves,Defensive Midfield,29,Al Hilal,€25.00m,25000000.0
+Portugal,Samú Costa,Defensive Midfield,25,Mallorca,€15.00m,15000000.0
+Portugal,Cristiano Ronaldo,Centre-Forward,41,Al Nassr,€12.00m,12000000.0
+Portugal,Rafael Leão,Left Winger,26,AC Milan,€65.00m,65000000.0
+Portugal,João Félix,Second Striker,26,Al Nassr,€25.00m,25000000.0
+Portugal,Gonçalo Ramos,Centre-Forward,24,PSG,€35.00m,35000000.0
+Portugal,Pedro Neto,Right Winger,26,Chelsea,€60.00m,60000000.0
+Portugal,Francisco Conceição,Right Winger,23,Juventus,€30.00m,30000000.0
+Portugal,Gonçalo Guedes,Left Winger,29,Real Sociedad,€6.00m,6000000.0
+Portugal,Francisco Trincão (Sporting Lisbon).,Attacking Midfield,26,Unknown,€35.00m,35000000.0
+Qatar,Shehab Elleithy,Goalkeeper,Unknown,Al Shahania,€483k,483333.3333333333
+Qatar,Salah Zakaria,Goalkeeper,Unknown,Al Duhail,€483k,483333.3333333333
+Qatar,Meshaal Barsham,Goalkeeper,28,Al Sadd,€700k,700000.0
+Qatar,Mahmoud Abunada,Goalkeeper,26,Al Rayyan,€400k,400000.0
+Qatar,Boualem Khoukhi,Defender,Unknown,Al Sadd,€355k,355000.0
+Qatar,Pedro Miguel,Defender,Unknown,Al Sadd,€355k,355000.0
+Qatar,Sultan Al Brake,Defender,Unknown,Al Duhail,€355k,355000.0
+Qatar,Tarek Salman,Centre-Back,28,Al Sadd,€500k,500000.0
+Qatar,Al-Hashmi Al-Hussain,Centre-Back,22,Al Arabi,€250k,250000.0
+Qatar,Ayoub Al-Alawi,Defender,Unknown,Al Gharafa,€355k,355000.0
+Qatar,Bassam Al-Rawi,Defender,Unknown,Al Duhail,€355k,355000.0
+Qatar,Rayyan Al-Ali,Defender,Unknown,Al Gharafa,€355k,355000.0
+Qatar,Issa Laye,Centre-Back,28,Al Arabi,€200k,200000.0
+Qatar,Lucas Mendes,Centre-Back,35,Al Wakrah,€350k,350000.0
+Qatar,Mohammed Waad,Left-Back,26,Al Shamal,€450k,450000.0
+Qatar,Niall Mason,Centre-Back,29,Qatar,€300k,300000.0
+Qatar,Ahmed Fathi,Defensive Midfield,33,Al Arabi,€250k,250000.0
+Qatar,Jassim Gaber,Defensive Midfield,24,Al Rayyan,€500k,500000.0
+Qatar,Assim Madibo,Defensive Midfield,29,Al Wakrah,€350k,350000.0
+Qatar,Abdulaziz Hatem,Midfielder,Unknown,Al Rayyan,€1.24m,1242500.0
+Qatar,Karim Boudiaf,Midfielder,Unknown,Al Duhail,€1.24m,1242500.0
+Qatar,Mohammed Mannai,Midfielder,Unknown,Al Shamal,€1.24m,1242500.0
+Qatar,Homam Al-Amin,Left-Back,26,Cultural Leonesa,€500k,500000.0
+Qatar,Almoez Ali,Forward,Unknown,Al Duhail,€250k,250000.0
+Qatar,Akram Afif,Left Winger,29,Al Sadd,€8.00m,8000000.0
+Qatar,Tahsin Mohammed,Forward,Unknown,Al Duhail,€250k,250000.0
+Qatar,Edmílson Junior,Left Winger,31,Al Duhail,€1.80m,1800000.0
+Qatar,Ahmed Al-Ganehi,Forward,Unknown,Al Gharafa,€250k,250000.0
+Qatar,Ahmed Alaa,Centre-Forward,33,Al Rayyan,€300k,300000.0
+Qatar,Sebastián Soria,Forward,Unknown,Qatar,€250k,250000.0
+Qatar,Hassan Al-Haydos,Forward,Unknown,Al Sadd,€250k,250000.0
+Qatar,Mubarak Shannan,Forward,Unknown,Al Duhail,€250k,250000.0
+Qatar,Mohammed Muntari,Centre-Forward,32,Al Gharafa,€200k,200000.0
+Qatar,Yusuf Abdurisag,Forward,Unknown,Al Wakrah,€250k,250000.0
+Saudi Arabia,Nawaf Al-Aqidi,Goalkeeper,26,Al-Nassr FC,€700k,700000.0
+Saudi Arabia,Mohammed Al-Yami,Goalkeeper,28,Al-Hilal SFC,€350k,350000.0
+Saudi Arabia,Ahmed Al-Kassar,Goalkeeper,35,Al-Qadsiah FC,€175k,175000.0
+Saudi Arabia,Abdulelah Al-Amri,Centre-Back,29,Al-Nassr FC,€1.00m,1000000.0
+Saudi Arabia,Rayan Hamed,Centre-Back,24,Al-Ahli SFC,€700k,700000.0
+Saudi Arabia,Ayman Yahya,Left-Back,25,Al-Nassr FC,€1.40m,1400000.0
+Saudi Arabia,Muteb Al-Mufarrij,Left-Back,29,Al-Taawoun FC,€400k,400000.0
+Saudi Arabia,Hassan Kadesh,Left-Back,33,Al-Ittihad Club,€300k,300000.0
+Saudi Arabia,Saud Abdulhamid,Right-Back,26,RC Lens,€5.00m,5000000.0
+Saudi Arabia,Ali Majrashi,Right-Back,26,Al-Ahli SFC,€1.20m,1200000.0
+Saudi Arabia,Ziyad Al-Johani,Defensive Midfield,24,Al-Ahli SFC,€800k,800000.0
+Saudi Arabia,Musab Al-Juwayr,Central Midfield,22,Al-Qadsiah FC,€4.50m,4500000.0
+Saudi Arabia,Murad Al-Hawsawi,Central Midfield,24,Al-Hilal SFC,€1.50m,1500000.0
+Saudi Arabia,Mohamed Kanno,Central Midfield,31,Al-Hilal SFC,€900k,900000.0
+Saudi Arabia,Naif Masoud,Central Midfield,25,Al-Fateh SC,€375k,375000.0
+Saudi Arabia,Salman Al-Faraj,Central Midfield,36,NEOM SC,€250k,250000.0
+Saudi Arabia,Marwan Al-Sahafi,Left Winger,22,Royal Antwerp FC,€1.00m,1000000.0
+Saudi Arabia,Khalid Al-Ghannam,Left Winger,25,Al-Ettifaq FC,€900k,900000.0
+Saudi Arabia,Turki Al-Ammar,Left Winger,26,Al-Qadsiah FC,€900k,900000.0
+Saudi Arabia,Sultan Mandash,Right Winger,31,Al-Hilal SFC,€400k,400000.0
+Saudi Arabia,Firas Al-Buraikan,Centre-Forward,26,Al-Ahli SFC,€4.00m,4000000.0
+Saudi Arabia,Saleh Al-Shehri,Centre-Forward,32,Al-Ittihad Club,€550k,550000.0
+Saudi Arabia,Abdullah Al-Hamdan,Centre-Forward,26,Al-Nassr FC,€325k,325000.0
+Scotland,Craig Gordon,Goalkeeper,43,Hearts,€25k,25000.0
+Scotland,Angus Gunn,Goalkeeper,30,Nottingham Forest,€1.50m,1500000.0
+Scotland,Liam Kelly,Goalkeeper,30,Rangers,€800k,800000.0
+Scotland,Grant Hanley,Centre-Back,34,Hibernian,€200k,200000.0
+Scotland,Jack Hendry,Centre-Back,31,Al Etiffaq,€2.50m,2500000.0
+Scotland,Aaron Hickey,Right-Back,23,Brentford,€16.00m,16000000.0
+Scotland,Dom Hyam,Centre-Back,30,Wrexham,€2.50m,2500000.0
+Scotland,Scott McKenna,Centre-Back,29,Dinamo Zagreb,€4.00m,4000000.0
+Scotland,Nathan Patterson,Right-Back,24,Everton,€10.00m,10000000.0
+Scotland,Anthony Ralston,Right-Back,27,Celtic,€1.50m,1500000.0
+Scotland,Andy Robertson,Left-Back,32,Liverpool,€10.00m,10000000.0
+Scotland,John Souttar,Centre-Back,29,Rangers,€2.00m,2000000.0
+Scotland,Kieran Tierney,Left-Back,28,Celtic,€8.00m,8000000.0
+Scotland,Ryan Christie,Central Midfield,31,Bournemouth,€9.00m,9000000.0
+Scotland,Finlay Curtis,Left Winger,19,Kilmarnock,€2.00m,2000000.0
+Scotland,Lewis Ferguson,Central Midfield,26,Bologna,€18.00m,18000000.0
+Scotland,Ben Gannon-Doak,Right Winger,20,Bournemouth,€16.00m,16000000.0
+Scotland,Billy Gilmour,Defensive Midfield,24,Napoli,€20.00m,20000000.0
+Scotland,John McGinn,Central Midfield,31,Aston Villa,€15.00m,15000000.0
+Scotland,Kenny McLean,Central Midfield,34,Norwich,€500k,500000.0
+Scotland,Scott McTominay,Central Midfield,29,Napoli,€45.00m,45000000.0
+Scotland,Ché Adams,Centre-Forward,29,Torino,€8.50m,8500000.0
+Scotland,Lyndon Dykes,Centre-Forward,30,Charlton Athletic,€1.00m,1000000.0
+Scotland,George Hirst,Centre-Forward,27,Ipswich,€8.00m,8000000.0
+Scotland,Lawrence Shankland,Centre-Forward,30,Hearts,€3.00m,3000000.0
+Scotland,Ross Stewart,Centre-Forward,29,Southampton,€2.80m,2800000.0
+Senegal,Yehvann Diouf,Goalkeeper,26,OGC Nice,€7.00m,7000000.0
+Senegal,Edouard Mendy,Goalkeeper,34,Al-Ahli SFC,€4.50m,4500000.0
+Senegal,Mory Diaw,Goalkeeper,32,Le Havre AC,€1.00m,1000000.0
+Senegal,Mamadou Sarr,Centre-Back,20,Chelsea FC,€25.00m,25000000.0
+Senegal,Moussa Niakhaté,Centre-Back,30,Olympique Lyon,€18.00m,18000000.0
+Senegal,Antoine Mendy,Centre-Back,21,OGC Nice,€6.00m,6000000.0
+Senegal,Nobel Mendy,Centre-Back,21,Rayo Vallecano,€6.00m,6000000.0
+Senegal,Kalidou Koulibaly,Centre-Back,34,Al-Hilal SFC,€5.00m,5000000.0
+Senegal,Abdoulaye Seck,Centre-Back,33,Maccabi Haifa,€500k,500000.0
+Senegal,El Hadji Malick Diouf,Left-Back,21,West Ham United,€28.00m,28000000.0
+Senegal,Ismail Jakobs,Left-Back,26,Galatasaray,€8.00m,8000000.0
+Senegal,Idrissa Gueye,Defensive Midfield,36,Everton FC,€1.00m,1000000.0
+Senegal,Pape Gueye,Central Midfield,27,Villarreal CF,€40.00m,40000000.0
+Senegal,Lamine Camara,Central Midfield,22,AS Monaco,€35.00m,35000000.0
+Senegal,Pape Matar Sarr,Central Midfield,23,Tottenham Hotspur,€32.00m,32000000.0
+Senegal,Habib Diarra,Central Midfield,22,Sunderland AFC,€32.00m,32000000.0
+Senegal,Pathé Ciss,Central Midfield,32,Rayo Vallecano,€2.00m,2000000.0
+Senegal,Krépin Diatta,Right Midfield,27,AS Monaco,€6.00m,6000000.0
+Senegal,Assane Diao,Left Winger,20,Como 1907,€30.00m,30000000.0
+Senegal,Mamadou Diakhon,Left Winger,20,Club Brugge KV,€9.00m,9000000.0
+Senegal,Iliman Ndiaye,Right Winger,26,Everton FC,€50.00m,50000000.0
+Senegal,Ismaïla Sarr,Right Winger,28,Crystal Palace,€35.00m,35000000.0
+Senegal,Ibrahim Mbaye,Right Winger,18,Paris Saint-Germain,€30.00m,30000000.0
+Senegal,Nicolas Jackson,Centre-Forward,24,Bayern Munich,€40.00m,40000000.0
+Senegal,Boulaye Dia,Centre-Forward,29,SS Lazio,€7.00m,7000000.0
+Senegal,Bamba Dieng,Centre-Forward,26,FC Lorient,€6.00m,6000000.0
+Senegal,Cherif Ndiaye,Centre-Forward,30,Samsunspor,€5.00m,5000000.0
+Senegal,Habib Diallo,Centre-Forward,30,FC Metz,€5.00m,5000000.0
+South Africa,Ronwen Williams,Goalkeeper,34,Mamelodi Sundowns FC,€900k,900000.0
+South Africa,Ricardo Goss,Goalkeeper,32,Siwelele Football Club ,€350k,350000.0
+South Africa,Renaldo Leaner,Goalkeeper,28,Sekhukhune United FC,€250k,250000.0
+South Africa,Mbekezeli Mbokazi,Centre-Back,20,Chicago Fire FC,€2.50m,2500000.0
+South Africa,Ime Okon,Centre-Back,22,Hannover 96,€2.00m,2000000.0
+South Africa,Nkosinathi Sibisi,Centre-Back,30,Orlando Pirates,€1.60m,1600000.0
+South Africa,Khulumani Ndamane,Centre-Back,22,Mamelodi Sundowns FC,€800k,800000.0
+South Africa,Samukele Kabini,Left-Back,22,Molde FK,€2.00m,2000000.0
+South Africa,Aubrey Modiba,Left-Back,30,Mamelodi Sundowns FC,€1.80m,1800000.0
+South Africa,Khuliso Mudau,Right-Back,31,Mamelodi Sundowns FC,€1.20m,1200000.0
+South Africa,Thabang Matuludi,Right-Back,27,Polokwane City FC,€900k,900000.0
+South Africa,Teboho Mokoena,Defensive Midfield,29,Mamelodi Sundowns FC,€2.50m,2500000.0
+South Africa,Thalente Mbatha,Central Midfield,26,Orlando Pirates,€1.60m,1600000.0
+South Africa,Jayden Adams,Central Midfield,25,Mamelodi Sundowns FC,€1.40m,1400000.0
+South Africa,Yaya Sithole,Central Midfield,27,CD Tondela,€600k,600000.0
+South Africa,Themba Zwane,Attacking Midfield,36,Mamelodi Sundowns FC,€300k,300000.0
+South Africa,Oswin Appollis,Left Winger,24,Orlando Pirates,€2.00m,2000000.0
+South Africa,Relebohile Mofokeng,Left Winger,21,Orlando Pirates,€2.00m,2000000.0
+South Africa,Tshepang Moremi,Left Winger,25,Orlando Pirates,€1.00m,1000000.0
+South Africa,Thapelo Maseko,Left Winger,22,AEL Limassol,€750k,750000.0
+South Africa,Bongokuhle Hlongwane,Right Winger,25,Minnesota United FC,€3.50m,3500000.0
+South Africa,Lyle Foster,Centre-Forward,25,Burnley FC,€10.00m,10000000.0
+South Africa,Evidence Makgopa,Centre-Forward,25,Orlando Pirates,€1.20m,1200000.0
+South Korea,Jo Hyun-Woo,Goalkeeper,Unknown,Ulsan HD,€767k,766666.6666666666
+South Korea,Kim Seung-Gyu,Goalkeeper,Unknown,FC Tokyo,€767k,766666.6666666666
+South Korea,Song Bum-Keun,Goalkeeper,Unknown,Jeonbuk Hyundai,€767k,766666.6666666666
+South Korea,Kim Min-Jae,Defender,Unknown,Bayern Munich,€4.65m,4650000.0
+South Korea,Jo Yu-Min,Defender,Unknown,Sharjah,€4.65m,4650000.0
+South Korea,Lee Han-Beom,Defender,Unknown,Midtjylland,€4.65m,4650000.0
+South Korea,Kim Tae-Hyun,Defender,Unknown,Kashima Antlers,€4.65m,4650000.0
+South Korea,Park Jin-Seop,Defender,Unknown,Zhejiang FC,€4.65m,4650000.0
+South Korea,Lee Ki-Hyeok,Defender,Unknown,Gangwon FC,€4.65m,4650000.0
+South Korea,Lee Tae-Seok,Defender,Unknown,Austria Vienna,€4.65m,4650000.0
+South Korea,Seol Young-Woo,Defender,Unknown,Red Star Belgrade,€4.65m,4650000.0
+South Korea,Jens Castrop,Central Midfield,22,Borussia Mönchengladbach,€6.00m,6000000.0
+South Korea,Kim Moon-Hwan,Defender,Unknown,Daejeon Hana,€4.65m,4650000.0
+South Korea,Yang Hyun-Jun,Midfielder,Unknown,Celtic,€6.39m,6391666.666666667
+South Korea,Paik Seung-Ho,Midfielder,Unknown,Birmingham City,€6.39m,6391666.666666667
+South Korea,Hwang In-Beom,Midfielder,Unknown,Feyenoord,€6.39m,6391666.666666667
+South Korea,Kim Jin-Kyu,Midfielder,Unknown,Jeonbuk Hyundai,€6.39m,6391666.666666667
+South Korea,Bae Jun-Ho,Midfielder,Unknown,Stoke City,€6.39m,6391666.666666667
+South Korea,Um Ji-Sung,Midfielder,Unknown,Swansea City,€6.39m,6391666.666666667
+South Korea,Hwang Hee-Chan,Midfielder,Unknown,Wolverhampton,€6.39m,6391666.666666667
+South Korea,Lee Dong-Gyeong,Midfielder,Unknown,Ulsan HD,€6.39m,6391666.666666667
+South Korea,Lee Jae-Sung,Midfielder,Unknown,Mainz,€6.39m,6391666.666666667
+South Korea,Lee Kang-In,Midfielder,Unknown,Paris Saint-Germain,€6.39m,6391666.666666667
+South Korea,Oh Hyun-Kyu,Forward,Unknown,Besiktas,€8.67m,8666666.666666666
+South Korea,Son Heung-Min,Forward,Unknown,LAFC,€8.67m,8666666.666666666
+South Korea,Cho Kyu-Sung,Forward,Unknown,Midtjylland,€8.67m,8666666.666666666
+Spain,Joan García,Goalkeeper,25,FC Barcelona,€40.00m,40000000.0
+Spain,David Raya,Goalkeeper,30,Arsenal FC,€35.00m,35000000.0
+Spain,Unai Simón,Goalkeeper,28,Athletic Bilbao,€25.00m,25000000.0
+Spain,Álex Remiro,Goalkeeper,31,Real Sociedad,€14.00m,14000000.0
+Spain,Pau Cubarsí,Centre-Back,19,FC Barcelona,€80.00m,80000000.0
+Spain,Dean Huijsen,Centre-Back,21,Real Madrid,€65.00m,65000000.0
+Spain,Cristhian Mosquera,Centre-Back,21,Arsenal FC,€35.00m,35000000.0
+Spain,Aymeric Laporte,Centre-Back,31,Athletic Bilbao,€9.00m,9000000.0
+Spain,Marc Cucurella,Left-Back,27,Chelsea FC,€50.00m,50000000.0
+Spain,Alejandro Grimaldo,Left-Back,30,Bayer 04 Leverkusen,€24.00m,24000000.0
+Spain,Pedro Porro,Right-Back,26,Tottenham Hotspur,€40.00m,40000000.0
+Spain,Marcos Llorente,Right-Back,31,Atlético de Madrid,€22.00m,22000000.0
+Spain,Martín Zubimendi,Defensive Midfield,27,Arsenal FC,€80.00m,80000000.0
+Spain,Rodri,Defensive Midfield,29,Manchester City,€65.00m,65000000.0
+Spain,Pedri,Central Midfield,23,FC Barcelona,€150.00m,150000000.0
+Spain,Carlos Soler,Central Midfield,29,Real Sociedad,€8.00m,8000000.0
+Spain,Pablo Fornals,Central Midfield,30,Real Betis Balompié,€8.00m,8000000.0
+Spain,Fermín López,Attacking Midfield,23,FC Barcelona,€100.00m,100000000.0
+Spain,Dani Olmo,Attacking Midfield,28,FC Barcelona,€60.00m,60000000.0
+Spain,Álex Baena,Left Winger,24,Atlético de Madrid,€45.00m,45000000.0
+Spain,Víctor Muñoz,Left Winger,22,CA Osasuna,€20.00m,20000000.0
+Spain,Ander Barrenetxea,Left Winger,24,Real Sociedad,€18.00m,18000000.0
+Spain,Lamine Yamal,Right Winger,18,FC Barcelona,€200.00m,200000000.0
+Spain,Yéremy Pino,Right Winger,23,Crystal Palace,€35.00m,35000000.0
+Spain,Ferran Torres,Centre-Forward,26,FC Barcelona,€50.00m,50000000.0
+Spain,Mikel Oyarzabal,Centre-Forward,29,Real Sociedad,€25.00m,25000000.0
+Spain,Borja Iglesias,Centre-Forward,33,Celta de Vigo,€3.00m,3000000.0
+Sweden,Viktor Johansson,Goalkeeper,27,Stoke City,€12.00m,12000000.0
+Sweden,Kristoffer Nordfeldt,Goalkeeper,36,AIK,€175k,175000.0
+Sweden,Jacob Widell Zetterstrom,Goalkeeper,27,Derby County,€2.50m,2500000.0
+Sweden,Hjalmar Ekdal,Centre-Back,27,Burnley,€6.00m,6000000.0
+Sweden,Gabriel Gudmundsson,Left-Back,27,Leeds United,€20.00m,20000000.0
+Sweden,Isak Hien,Centre-Back,27,Atalanta,€22.00m,22000000.0
+Sweden,Emil Holm,Right-Back,26,Juventus,€13.00m,13000000.0
+Sweden,Gustaf Lagerbielke,Centre-Back,26,Braga,€5.00m,5000000.0
+Sweden,Victor Lindelöf,Centre-Back,31,Aston Villa,€6.00m,6000000.0
+Sweden,Erik Smith,Centre-Back,29,St. Pauli,€5.00m,5000000.0
+Sweden,Carl Starfelt,Centre-Back,30,Celta Vigo,€5.00m,5000000.0
+Sweden,Elliot Stroud,Left Midfield,23,Mjallby,€3.00m,3000000.0
+Sweden,Daniel Svensson,Left-Back,24,Borussia Dortmund,€22.00m,22000000.0
+Sweden,Taha Ali,Left Winger,27,Malmo,€1.20m,1200000.0
+Sweden,Yasin Ayari,Central Midfield,22,Brighton,€30.00m,30000000.0
+Sweden,Lucas Bergvall,Central Midfield,20,Tottenham,€40.00m,40000000.0
+Sweden,Jesper Karlström,Defensive Midfield,30,Udinese,€4.00m,4000000.0
+Sweden,Ken Sema,Left-Back,32,Pafos,€1.00m,1000000.0
+Sweden,Mattias Svanberg,Central Midfield,27,Wolfsburg,€9.00m,9000000.0
+Sweden,Besfort Zeneli,Central Midfield,23,Union St-Gilloise,€4.50m,4500000.0
+Sweden,Alexander Bernhardsson,Right Winger,27,Holstein Kiel,€3.00m,3000000.0
+Sweden,Anthony Elanga,Right Winger,24,Newcastle United,€40.00m,40000000.0
+Sweden,Viktor Gyökeres,Centre-Forward,27,Arsenal,€65.00m,65000000.0
+Sweden,Alexander Isak,Centre-Forward,26,Liverpool,€100.00m,100000000.0
+Sweden,Gustaf Nilsson,Centre-Forward,28,Club Brugge,€2.00m,2000000.0
+Sweden,Benjamin Nygren,Right Winger,24,Celtic,€14.00m,14000000.0
+Switzerland,Gregor Kobel,Goalkeeper,28,Borussia Dortmund,€40.00m,40000000.0
+Switzerland,Yvon Mvogo,Goalkeeper,31,Lorient,€3.00m,3000000.0
+Switzerland,Marvin Keller,Goalkeeper,23,Young Boys,€7.00m,7000000.0
+Switzerland,Manuel Akanji,Centre-Back,30,Inter Milan,€18.00m,18000000.0
+Switzerland,Nico Elvedi,Centre-Back,29,Borussia Mönchengladbach,€8.00m,8000000.0
+Switzerland,Ricardo Rodriguez,Left-Back,33,Real Betis,€1.50m,1500000.0
+Switzerland,Silvan Widmer,Right-Back,33,Mainz,€800k,800000.0
+Switzerland,Miro Muheim,Left-Back,28,Hamburger SV,€5.00m,5000000.0
+Switzerland,Aurèle Amenda,Centre-Back,22,Eintracht Frankfurt,€8.00m,8000000.0
+Switzerland,Eray Cömert,Centre-Back,28,Valencia,€2.50m,2500000.0
+Switzerland,Luca Jaquez,Centre-Back,22,Stuttgart,€10.00m,10000000.0
+Switzerland,Granit Xhaka,Defensive Midfield,33,Sunderland,€10.00m,10000000.0
+Switzerland,Johan Manzambi,Central Midfield,20,Freiburg,€35.00m,35000000.0
+Switzerland,Remo Freuler,Central Midfield,34,Bologna,€4.00m,4000000.0
+Switzerland,Denis Zakaria,Defensive Midfield,29,Monaco,€25.00m,25000000.0
+Switzerland,Ardon Jashari,Defensive Midfield,23,AC Milan,€30.00m,30000000.0
+Switzerland,Djibril Sow,Central Midfield,29,Sevilla,€7.50m,7500000.0
+Switzerland,Christian Fassnacht,Attacking Midfield,32,Young Boys,€2.00m,2000000.0
+Switzerland,Michel Aebischer,Central Midfield,29,Pisa,€4.50m,4500000.0
+Switzerland,Fabian Rieder,Attacking Midfield,24,Augsburg,€8.00m,8000000.0
+Switzerland,Rubén Vargas,Left Winger,27,Sevilla,€12.00m,12000000.0
+Switzerland,Breel Embolo,Centre-Forward,29,Rennes,€12.00m,12000000.0
+Switzerland,Noah Okafor,Left Winger,25,Leeds,€18.00m,18000000.0
+Switzerland,Dan Ndoye,Right Winger,25,Nottingham Forest,€35.00m,35000000.0
+Switzerland,Zeki Amdouni,Centre-Forward,25,Burnley,€9.00m,9000000.0
+Switzerland,Cedric Itten,Centre-Forward,29,Fortuna Dusseldorf,€1.80m,1800000.0
+Tunisia,Aymen Dahmen,Goalkeeper,29,CS Sfaxien,€800k,800000.0
+Tunisia,Sabri Ben Hessen,Goalkeeper,29,Étoile du Sahel,€400k,400000.0
+Tunisia,Abdelmouhib Chamakh,Goalkeeper,24,Club Africain,€450k,450000.0
+Tunisia,Montassar Talbi,Centre-Back,27,Lorient,€7.00m,7000000.0
+Tunisia,Dylan Bronn,Centre-Back,30,Servette,€800k,800000.0
+Tunisia,Omar Rekik,Centre-Back,24,Maribor,€500k,500000.0
+Tunisia,Yan Valery,Right-Back,27,Young Boys,€1.30m,1300000.0
+Tunisia,Ali Abdi,Left-Back,32,Nice,€2.50m,2500000.0
+Tunisia,Moutaz Neffati,Right-Back,21,IFK Norrköping,€900k,900000.0
+Tunisia,Raed Chikhaoui,Centre-Back,21,US Monastir,€250k,250000.0
+Tunisia,Adam Arous,Centre-Back,21,Kasımpaşa,€1.00m,1000000.0
+Tunisia,Mohamed Amine Ben Hamida,Left-Back,30,Espérance de Tunis,€700k,700000.0
+Tunisia,Ellyes Skhiri,Defensive Midfield,31,Eintracht Frankfurt,€6.00m,6000000.0
+Tunisia,Hannibal Mejbri,Attacking Midfield,23,Burnley,€16.00m,16000000.0
+Tunisia,Anis Ben Slimane,Central Midfield,25,Norwich City,€3.00m,3000000.0
+Tunisia,Hadj Mahmoud,Defensive Midfield,26,Lugano,€2.50m,2500000.0
+Tunisia,Rani Khedira,Defensive Midfield,32,Union Berlin,€2.00m,2000000.0
+Tunisia,Mortadha Ben Ouanes,Left Winger,31,Kasımpaşa,€1.50m,1500000.0
+Tunisia,Elias Achouri,Left Winger,27,Copenhagen,€3.50m,3500000.0
+Tunisia,Ismaël Gharbi,Left Winger,22,Augsburg,€5.00m,5000000.0
+Tunisia,Elias Saad,Left Winger,26,Hannover 96,€2.50m,2500000.0
+Tunisia,Sebastian Tounekti,Left Winger,23,Celtic,€5.00m,5000000.0
+Tunisia,Firas Chaouat,Centre-Forward,30,Club Africain,€850k,850000.0
+Tunisia,Khalil Ayari,Right Winger,21,Paris Saint-Germain,€800k,800000.0
+Tunisia,Hazem Mastouri,Centre-Forward,28,Dynamo Makhachkala,€700k,700000.0
+Tunisia,Rayan Elloumi,Centre-Forward,18,Vancouver Whitecaps,€600k,600000.0
+Tunisia,Elias Saad,Left Winger,26,Hannover 96,€2.50m,2500000.0
+Turkey,Ugurcan Cakir,Goalkeeper,Unknown,Galatasaray,€5.50m,5500000.0
+Turkey,Mert Gunok,Goalkeeper,37,Fenerbahce,€500k,500000.0
+Turkey,Altay Bayindir,Goalkeeper,Unknown,Man United,€5.50m,5500000.0
+Turkey,Muhammed Sengezer,Goalkeeper,29,Istanbul Basaksehir,€2.50m,2500000.0
+Turkey,Ersin Destanoglou,Goalkeeper,Unknown,Besiktas,€5.50m,5500000.0
+Turkey,Merih Demiral,Centre-Back,28,Al-Ahli,€14.00m,14000000.0
+Turkey,Zeki Celik,Right-Back,29,AS Roma,€12.00m,12000000.0
+Turkey,Caglar Soyuncu,Centre-Back,29,Fenerbahce,€4.50m,4500000.0
+Turkey,Mert Muldur (Fenerbahce) Ferdi Kadioglu (Brighton & Hove Albion),Right-Back,27,Unknown,€7.00m,7000000.0
+Turkey,Ozan Kabak,Centre-Back,26,TSG Hoffenheim,€10.00m,10000000.0
+Turkey,Abdulkerim Bardakci,Centre-Back,31,Galatasaray,€6.50m,6500000.0
+Turkey,Eren Elmali,Left-Back,25,Galatasaray,€5.00m,5000000.0
+Turkey,Samet Akaydin,Centre-Back,32,Caykur Rizesport,€1.20m,1200000.0
+Turkey,Mustafa Eskihellac,Left-Back,29,Trabzonspor,€3.50m,3500000.0
+Turkey,Yusuf Akcicek,Centre-Back,20,Al-Hilal,€15.00m,15000000.0
+Turkey,Ahmetcan Kaplan,Centre-Back,23,NEC Nijmegen,€5.00m,5000000.0
+Turkey,"Hakan Calhanoglou (Inter Milan, Kaan Ayhan (Galatasaray), Orkun Kokcu (Besiktas), Ismail Yuksek (Fenerbahce), Salih Ozcan (Borussia Dortmund), Atakan Karazor (VfB Stuttgart), Demir Ege Tiknaz (Besiktas)",Defensive Midfield,27,Unknown,€15.00m,15000000.0
+Turkey,Kerem Akturkoglu,Left Winger,27,Fenerbahce,€22.00m,22000000.0
+Turkey,Irfan Can Kahveci,Right Winger,30,Kasimpasa,€3.50m,3500000.0
+Turkey,Baris Apler Yilmaz,Forward,Unknown,Galatasaray,€6.00m,6000000.0
+Turkey,Arda Guler,Attacking Midfield,21,Real Madrid,€90.00m,90000000.0
+Turkey,Kenan Yildiz,Forward,Unknown,Juventus,€6.00m,6000000.0
+Turkey,Yunus Akgun,Right Winger,25,Galatasaray,€18.00m,18000000.0
+Turkey,Oguz Aydin,Forward,Unknown,Fenerbahce,€6.00m,6000000.0
+Turkey,Deniz Gul,Centre-Forward,21,Porto,€6.00m,6000000.0
+Turkey,Yusuf Sari,Right Winger,27,Basaksehir,€3.50m,3500000.0
+Turkey,Can Uzun,Attacking Midfield,20,Eintracht Frankfurt,€45.00m,45000000.0
+Turkey,Aral Simsir,Left Winger,23,Midtjylland,€6.00m,6000000.0
+United States,Patrick Schulte,Goalkeeper,25,Columbus Crew,€3.50m,3500000.0
+United States,Matt Turner,Goalkeeper,31,New England Revolution,€2.50m,2500000.0
+United States,Chris Brady,Goalkeeper,22,Chicago Fire FC,€2.50m,2500000.0
+United States,Matt Freese,Goalkeeper,27,New York City FC,€2.00m,2000000.0
+United States,Chris Richards,Centre-Back,26,Crystal Palace,€25.00m,25000000.0
+United States,Auston Trusty,Centre-Back,27,Celtic FC,€6.00m,6000000.0
+United States,Mark McKenzie,Centre-Back,27,FC Toulouse,€6.00m,6000000.0
+United States,Miles Robinson,Centre-Back,29,FC Cincinnati,€3.50m,3500000.0
+United States,Tim Ream,Centre-Back,38,Charlotte FC,€200k,200000.0
+United States,Antonee Robinson,Left-Back,28,Fulham FC,€25.00m,25000000.0
+United States,Joe Scally,Right-Back,23,Borussia Mönchengladbach,€7.00m,7000000.0
+United States,Alex Freeman,Right-Back,21,Villarreal CF,€3.50m,3500000.0
+United States,Tanner Tessmann,Defensive Midfield,24,Olympique Lyon,€10.00m,10000000.0
+United States,Weston McKennie,Central Midfield,27,Juventus FC,€30.00m,30000000.0
+United States,Johnny Cardoso,Central Midfield,24,Atlético de Madrid,€22.00m,22000000.0
+United States,Aidan Morris,Central Midfield,24,Middlesbrough FC,€9.00m,9000000.0
+United States,Sebastian Berhalter,Central Midfield,25,Vancouver Whitecaps FC,€5.00m,5000000.0
+United States,Cristian Roldán,Central Midfield,30,Seattle Sounders FC,€3.50m,3500000.0
+United States,Timothy Weah,Right Midfield,26,Olympique Marseille,€20.00m,20000000.0
+United States,Malik Tillman,Attacking Midfield,23,Bayer 04 Leverkusen,€30.00m,30000000.0
+United States,Brenden Aaronson,Attacking Midfield,25,Leeds United,€18.00m,18000000.0
+United States,Giovanni Reyna,Attacking Midfield,23,Borussia Mönchengladbach,€4.00m,4000000.0
+United States,Max Arfsten,Left Winger,25,Columbus Crew,€4.50m,4500000.0
+United States,Christian Pulisic,Right Winger,27,AC Milan,€50.00m,50000000.0
+United States,Folarin Balogun,Centre-Forward,24,AS Monaco,€30.00m,30000000.0
+United States,Ricardo Pepi,Centre-Forward,23,PSV Eindhoven,€25.00m,25000000.0
+United States,Patrick Agyemang,Centre-Forward,25,Derby County,€9.00m,9000000.0
+Uruguay,Santiago Mele,Goalkeeper,28,CF Monterrey,€2.20m,2200000.0
+Uruguay,Sergio Rochet,Goalkeeper,33,Sport Club Internacional,€2.00m,2000000.0
+Uruguay,Fernando Muslera,Goalkeeper,39,Club Estudiantes de La Plata,€750k,750000.0
+Uruguay,Ronald Araujo,Centre-Back,27,FC Barcelona,€20.00m,20000000.0
+Uruguay,José María Giménez,Centre-Back,31,Atlético de Madrid,€12.00m,12000000.0
+Uruguay,Santiago Bueno,Centre-Back,27,Wolverhampton Wanderers,€10.00m,10000000.0
+Uruguay,Sebastián Cáceres,Centre-Back,26,CF América,€4.50m,4500000.0
+Uruguay,Maxi Araújo,Left-Back,26,Sporting CP,€25.00m,25000000.0
+Uruguay,Mathías Olivera,Left-Back,28,SSC Napoli,€15.00m,15000000.0
+Uruguay,Joaquín Piquerez,Left-Back,27,Sociedade Esportiva Palmeiras,€12.00m,12000000.0
+Uruguay,Juan Manuel Sanabria,Left-Back,26,Real Salt Lake City,€4.50m,4500000.0
+Uruguay,Matías Viña,Left-Back,28,CA River Plate,€4.00m,4000000.0
+Uruguay,José Luis Rodríguez,Right-Back,29,Clube de Regatas Vasco da Gama,€1.50m,1500000.0
+Uruguay,Guillermo Varela,Right-Back,33,CR Flamengo,€1.20m,1200000.0
+Uruguay,Manuel Ugarte,Defensive Midfield,25,Manchester United,€30.00m,30000000.0
+Uruguay,Emiliano Martínez,Defensive Midfield,26,Sociedade Esportiva Palmeiras,€8.00m,8000000.0
+Uruguay,Nicolás Fonseca,Defensive Midfield,27,Real Oviedo,€3.00m,3000000.0
+Uruguay,Federico Valverde,Central Midfield,27,Real Madrid,€120.00m,120000000.0
+Uruguay,Nicolás de la Cruz,Central Midfield,28,CR Flamengo,€9.00m,9000000.0
+Uruguay,Giorgian de Arrascaeta,Attacking Midfield,31,CR Flamengo,€15.00m,15000000.0
+Uruguay,Brian Rodríguez,Left Winger,26,CF América,€6.50m,6500000.0
+Uruguay,Agustín Canobbio,Left Winger,27,Fluminense Football Club,€6.00m,6000000.0
+Uruguay,Facundo Torres,Right Winger,26,Austin FC,€10.00m,10000000.0
+Uruguay,Facundo Pellistri,Right Winger,24,Panathinaikos,€6.00m,6000000.0
+Uruguay,Darwin Núñez,Centre-Forward,26,Al-Hilal SFC,€25.00m,25000000.0
+Uruguay,Federico Viñas,Centre-Forward,27,Real Oviedo,€4.00m,4000000.0
+Uruguay,Agustín Álvarez,Centre-Forward,25,AC Monza,€2.80m,2800000.0
+Uruguay,Rodrigo Aguirre,Centre-Forward,31,Tigres UANL,€2.50m,2500000.0
+Uzbekistan,Vladimir Nazarov,Goalkeeper,23,Pakhtakor,€400k,400000.0
+Uzbekistan,Utkir Yusupov,Goalkeeper,35,Navbahor,€500k,500000.0
+Uzbekistan,Botirali Ergashev,Goalkeeper,30,AGMK,€500k,500000.0
+Uzbekistan,Abduvokhid Nematov,Goalkeeper,25,Nasaf,€1.50m,1500000.0
+Uzbekistan,Ibrohimkhalil Yuldoshev,Left-Back,25,Neftchi,€750k,750000.0
+Uzbekistan,Avazbek Ulmasaliev,Centre-Back,26,AGMK,€500k,500000.0
+Uzbekistan,Jakhongir Urozov,Centre-Back,22,Dinamo Samarqand,€600k,600000.0
+Uzbekistan,Rustamjon Ashurmatov,Centre-Back,29,Esteghlal,€700k,700000.0
+Uzbekistan,Mukhammadkodir Hamraliev,Defender,Unknown,Pakhtakor,€3.28m,3282692.3076923075
+Uzbekistan,Umarbek Eshmurodov,Centre-Back,33,Nasaf,€450k,450000.0
+Uzbekistan,Abdukodir Khusanov,Centre-Back,22,Manchester City,€35.00m,35000000.0
+Uzbekistan,Abdulla Abdullaev,Defensive Midfield,28,Dibba Al Fujairah,€600k,600000.0
+Uzbekistan,Farrukh Sayfiev,Left-Back,35,Neftchi,€225k,225000.0
+Uzbekistan,Khojiakbar Alijonov,Defender,Unknown,Pakhtakor,€3.28m,3282692.3076923075
+Uzbekistan,Sherzod Nasrullaev,Left-Back,27,Nasaf,€1.20m,1200000.0
+Uzbekistan,Muhammadrasul Abdumajidov,Defender,Unknown,Pakhtakor,€3.28m,3282692.3076923075
+Uzbekistan,Behruz Karimov,Right-Back,18,Surkhon,€350k,350000.0
+Uzbekistan,Diyor Ortikboev,Centre-Back,23,Khorazm,€300k,300000.0
+Uzbekistan,Kuvondik Ruziev,Attacking Midfield,31,Neftchi,€200k,200000.0
+Uzbekistan,Sherzod Esanov,Central Midfield,23,Buxoro,€450k,450000.0
+Uzbekistan,Nodirbek Abdurazzokov,Midfielder,Unknown,AGMK,€1.31m,1313888.888888889
+Uzbekistan,Odiljon Khamrobekov,Defensive Midfield,30,Tractor,€1.00m,1000000.0
+Uzbekistan,Umarali Rakhmonaliev,Defensive Midfield,22,Sabah,€800k,800000.0
+Uzbekistan,Alisher Odilov,Right Winger,24,Neftchi,€750k,750000.0
+Uzbekistan,Sardorbek Rakhmonov,Midfielder,Unknown,Nasaf,€1.31m,1313888.888888889
+Uzbekistan,Akmal Mozgovoy,Central Midfield,27,Pakhtakor,€1.40m,1400000.0
+Uzbekistan,Otabek Shukurov,Central Midfield,29,Baniyas,€1.60m,1600000.0
+Uzbekistan,Jamshid Iskanderov,Attacking Midfield,32,Neftchi,€1.00m,1000000.0
+Uzbekistan,Jasurbek Jaloliddinov,Attacking Midfield,24,Sogdiana,€500k,500000.0
+Uzbekistan,Azizjon Ganiev,Central Midfield,28,Al Bataeh,€2.20m,2200000.0
+Uzbekistan,Abbosek Fayzullaev,Right Winger,22,Istanbul Basaksehir,€7.00m,7000000.0
+Uzbekistan,Jaloliddin Masharipov,Left Winger,32,Esteghlal,€1.20m,1200000.0
+Uzbekistan,Dostonbek Khamdamov,Right Winger,29,Pakhtakor,€900k,900000.0
+Uzbekistan,Oston Urunov,Left Winger,25,Persepolis,€2.00m,2000000.0
+Uzbekistan,Ruslanbek Jiyanov,Left Winger,24,Navbahor,€800k,800000.0
+Uzbekistan,Azizbek Amonov,Forward,Unknown,Buxoro,€2.01m,2010000.0
+Uzbekistan,Khusain Norchaev,Centre-Forward,24,Navbahor,€750k,750000.0
+Uzbekistan,Sherzod Temirov,Centre-Forward,27,Erbil,€600k,600000.0
+Uzbekistan,Igor Sergeev,Centre-Forward,33,Persepolis,€1.20m,1200000.0
+Uzbekistan,Eldor Shomurodov,Centre-Forward,30,Istanbul Basaksehir,€7.00m,7000000.0

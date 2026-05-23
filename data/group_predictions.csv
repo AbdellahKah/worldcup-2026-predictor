@@ -1,0 +1,73 @@
+match_id,group,home_team,away_team,home_score,away_score,home_corners,away_corners,home_yellow_cards,away_yellow_cards,home_red_cards,away_red_cards,winner
+1,A,Mexico,South Africa,2,0,6,3,1,2,0,0,Mexico
+2,A,South Korea,Czech Republic,1,0,5,4,1,1,0,0,South Korea
+3,B,Canada,Bosnia and Herzegovina,2,0,5,3,1,2,0,0,Canada
+4,D,USA,Paraguay,1,0,4,4,1,1,0,0,USA
+5,C,Haiti,Scotland,0,1,3,5,1,1,0,0,Scotland
+6,D,Australia,Turkey,0,1,4,4,1,1,0,0,Turkey
+7,C,Brazil,Morocco,1,0,5,4,1,1,0,0,Brazil
+8,B,Qatar,Switzerland,0,2,2,6,2,1,0,0,Switzerland
+9,E,Ivory Coast,Ecuador,0,1,3,5,2,1,0,0,Ecuador
+10,E,Germany,Curaçao,2,0,6,2,1,2,0,0,Germany
+11,F,Netherlands,Japan,1,0,5,5,1,1,0,0,Netherlands
+12,F,Sweden,Tunisia,1,0,4,4,1,1,0,0,Sweden
+13,H,Saudi Arabia,Uruguay,0,2,3,5,2,1,0,0,Uruguay
+14,H,Spain,Cape Verde,3,0,7,2,0,3,0,0,Spain
+15,G,Iran,New Zealand,1,0,3,3,1,1,0,0,Iran
+16,G,Belgium,Egypt,1,0,5,4,1,1,0,0,Belgium
+17,I,France,Senegal,1,0,5,4,1,2,0,0,France
+18,I,Iraq,Norway,0,2,3,5,2,1,0,0,Norway
+19,J,Argentina,Algeria,2,0,7,3,1,2,0,0,Argentina
+20,J,Austria,Jordan,1,0,5,3,1,1,0,0,Austria
+21,L,Ghana,Panama,0,1,3,5,2,1,0,0,Panama
+22,L,England,Croatia,1,0,5,4,1,1,0,0,England
+23,K,Portugal,DR Congo,2,0,7,3,1,2,0,0,Portugal
+24,K,Uzbekistan,Colombia,0,1,3,5,2,1,0,0,Colombia
+25,A,Czech Republic,South Africa,1,0,4,3,1,1,0,0,Czech Republic
+26,B,Switzerland,Bosnia and Herzegovina,2,0,6,3,1,2,0,0,Switzerland
+27,B,Canada,Qatar,2,0,5,3,1,2,0,0,Canada
+28,A,Mexico,South Korea,1,0,5,4,1,1,0,0,Mexico
+29,C,Brazil,Haiti,2,0,6,2,1,2,0,0,Brazil
+30,C,Scotland,Morocco,0,1,3,5,2,1,0,0,Morocco
+31,D,Turkey,Paraguay,0,1,4,4,1,1,0,0,Paraguay
+32,D,USA,Australia,1,0,4,4,1,1,0,0,USA
+33,E,Germany,Ivory Coast,1,0,6,4,1,2,0,0,Germany
+34,E,Ecuador,Curaçao,2,0,6,3,1,2,0,0,Ecuador
+35,F,Netherlands,Sweden,1,0,6,4,1,2,0,0,Netherlands
+36,F,Tunisia,Japan,0,1,3,5,2,1,0,0,Japan
+37,H,Uruguay,Cape Verde,2,0,6,3,1,2,0,0,Uruguay
+38,H,Spain,Saudi Arabia,3,0,7,2,1,3,0,0,Spain
+39,G,Belgium,Iran,1,0,4,3,1,1,0,0,Belgium
+40,G,New Zealand,Egypt,0,1,4,4,1,1,0,0,Egypt
+41,I,Norway,Senegal,0,1,5,5,1,1,0,0,Senegal
+42,I,France,Iraq,2,0,6,2,1,2,0,0,France
+43,J,Argentina,Austria,2,0,7,3,1,2,0,0,Argentina
+44,J,Jordan,Algeria,0,1,3,5,1,1,0,0,Algeria
+45,L,England,Ghana,2,0,7,3,1,2,0,0,England
+46,L,Panama,Croatia,0,1,3,5,1,1,0,0,Croatia
+47,K,Portugal,Uzbekistan,1,0,6,4,1,2,0,0,Portugal
+48,K,Colombia,DR Congo,2,0,6,3,1,2,0,0,Colombia
+49,C,Scotland,Brazil,0,1,4,6,2,1,0,0,Brazil
+50,C,Morocco,Haiti,2,0,6,2,1,2,0,0,Morocco
+51,B,Switzerland,Canada,1,0,5,4,1,1,0,0,Switzerland
+52,B,Bosnia and Herzegovina,Qatar,1,0,3,3,1,1,0,0,Bosnia and Herzegovina
+53,A,Czech Republic,Mexico,0,1,3,5,2,1,0,0,Mexico
+54,A,South Africa,South Korea,0,1,3,5,2,1,0,0,South Korea
+55,E,Curaçao,Ivory Coast,0,1,3,5,2,1,0,0,Ivory Coast
+56,E,Ecuador,Germany,0,1,4,5,1,1,0,0,Germany
+57,F,Japan,Sweden,1,0,5,3,1,2,0,0,Japan
+58,F,Tunisia,Netherlands,0,2,3,5,2,1,0,0,Netherlands
+59,D,Turkey,USA,1,0,5,4,1,1,0,0,Turkey
+60,D,Paraguay,Australia,1,0,3,3,1,1,0,0,Paraguay
+61,I,Norway,France,0,1,5,6,2,1,0,0,France
+62,I,Senegal,Iraq,2,0,5,3,1,2,0,0,Senegal
+63,G,Egypt,Iran,0,1,4,4,1,1,0,0,Iran
+64,G,New Zealand,Belgium,0,1,3,5,2,1,0,0,Belgium
+65,H,Cape Verde,Saudi Arabia,0,1,3,3,2,1,0,0,Saudi Arabia
+66,H,Uruguay,Spain,0,1,4,6,2,1,0,0,Spain
+67,L,Panama,England,0,2,2,6,2,1,0,0,England
+68,L,Croatia,Ghana,2,0,6,3,1,2,0,0,Croatia
+69,J,Algeria,Austria,0,1,4,4,1,1,0,0,Austria
+70,J,Jordan,Argentina,0,2,2,7,2,1,0,0,Argentina
+71,K,Colombia,Portugal,0,1,4,5,1,1,0,0,Portugal
+72,K,DR Congo,Uzbekistan,0,1,4,5,1,1,0,0,Uzbekistan

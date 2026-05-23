@@ -1,0 +1,33 @@
+match_id,round,slot_home,slot_away,predicted_home_team,predicted_away_team,home_score,away_score,home_corners,away_corners,home_yellow_cards,away_yellow_cards,home_red_cards,away_red_cards,penalties,winner,home_confidence,away_confidence
+73,Round of 32,Runner-up Group A,Runner-up Group B,South Korea,Canada,1,0,5,4,1,1,0,0,False,South Korea,0.3465,0.448
+74,Round of 32,Winner Group E,3rd Group ABCDF,Germany,Czech Republic,1,0,6,4,1,2,0,0,False,Germany,0.4634,0.235
+75,Round of 32,Winner Group F,Runner-up Group C,Netherlands,Morocco,0,1,5,5,1,1,0,0,False,Morocco,0.4524,0.383
+76,Round of 32,Winner Group C,Runner-up Group F,Brazil,Japan,1,0,5,4,1,1,0,0,False,Brazil,0.5245,0.343
+77,Round of 32,Winner Group I,3rd Group CDFGH,France,Scotland,1,0,6,3,1,2,0,0,False,France,0.5539,0.2463
+78,Round of 32,Runner-up Group E,Runner-up Group I,Ecuador,Senegal,0,1,4,4,1,1,0,0,False,Senegal,0.3449,0.3303
+79,Round of 32,Winner Group A,3rd Group CEFHI,Mexico,Ivory Coast,1,0,5,3,1,2,0,0,False,Mexico,0.5914,0.2558
+80,Round of 32,Winner Group L,3rd Group EHIJK,England,Norway,1,0,6,5,1,2,0,0,False,England,0.593,0.145
+81,Round of 32,Winner Group D,3rd Group BEFIJ,USA,Sweden,1,0,5,4,1,1,0,0,False,USA,0.2858,0.0872
+82,Round of 32,Winner Group G,3rd Group AEHIJ,Belgium,Paraguay,0,1,4,4,1,1,0,0,False,Paraguay,0.3945,0.0625
+83,Round of 32,Runner-up Group K,Runner-up Group L,Colombia,Croatia,1,0,4,4,1,1,0,0,False,Colombia,0.3864,0.4445
+84,Round of 32,Winner Group H,Runner-up Group J,Spain,Austria,1,0,7,3,1,2,0,0,False,Spain,0.8031,0.3894
+85,Round of 32,Winner Group B,3rd Group EFGIJ,Switzerland,Egypt,1,0,5,4,1,2,0,0,False,Switzerland,0.6052,0.1161
+86,Round of 32,Winner Group J,Runner-up Group H,Argentina,Uruguay,1,0,6,4,1,2,0,0,False,Argentina,0.8135,0.5979
+87,Round of 32,Winner Group K,3rd Group DEIJL,Portugal,Uzbekistan,1,0,6,4,1,2,0,0,False,Portugal,0.5201,0.1064
+88,Round of 32,Runner-up Group D,Runner-up Group G,Turkey,Iran,2,1,5,4,1,1,0,0,False,Turkey,0.2668,0.2553
+89,Round of 16,Winner Match 74,Winner Match 77,Germany,France,0,1,5,6,2,1,0,0,False,France,0.354,0.4508
+90,Round of 16,Winner Match 73,Winner Match 75,South Korea,Morocco,0,1,4,5,2,1,0,0,False,Morocco,0.2174,0.2058
+91,Round of 16,Winner Match 76,Winner Match 78,Brazil,Senegal,1,0,5,4,1,2,0,0,False,Brazil,0.3774,0.2221
+92,Round of 16,Winner Match 79,Winner Match 80,Mexico,England,0,1,4,5,2,1,0,0,False,England,0.4651,0.4684
+93,Round of 16,Winner Match 83,Winner Match 84,Colombia,Spain,0,1,4,6,2,1,0,0,False,Spain,0.2165,0.6845
+94,Round of 16,Winner Match 81,Winner Match 82,USA,Paraguay,1,0,4,4,1,1,0,0,False,USA,0.206,0.0371
+95,Round of 16,Winner Match 86,Winner Match 88,Argentina,Turkey,2,0,7,4,1,2,0,0,False,Argentina,0.6673,0.1625
+96,Round of 16,Winner Match 85,Winner Match 87,Switzerland,Portugal,0,1,4,5,1,1,0,0,False,Portugal,0.4055,0.4429
+97,Quarter-final,Winner Match 89,Winner Match 90,France,Morocco,1,0,5,4,1,2,0,0,False,France,0.3464,0.145
+98,Quarter-final,Winner Match 93,Winner Match 94,Spain,USA,1,0,7,3,1,2,0,0,False,Spain,0.5257,0.1437
+99,Quarter-final,Winner Match 91,Winner Match 92,Brazil,England,0,1,5,6,1,1,0,0,False,England,0.2516,0.3233
+100,Quarter-final,Winner Match 95,Winner Match 96,Argentina,Portugal,1,0,6,5,1,2,0,0,False,Argentina,0.592,0.357
+101,Semi-final,Winner Match 97,Winner Match 98,France,Spain,0,1,5,6,1,1,0,0,False,Spain,0.2347,0.4415
+102,Semi-final,Winner Match 99,Winner Match 100,England,Argentina,0,1,5,6,2,1,0,0,False,Argentina,0.1853,0.4479
+103,Third-place play-off,Loser Match 101,Loser Match 102,France,England,1,0,6,5,1,1,0,0,False,France,0.1113,0.0999
+104,Final,Winner Match 101,Winner Match 102,Spain,Argentina,1,0,6,5,1,1,0,0,False,Spain,0.3131,0.3162
