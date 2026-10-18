@@ -16,7 +16,7 @@ A simulator, a generated bracket, or a runtime benchmark does not by itself demo
 
 *   **Hierarchical Bayesian Dixon-Coles Model**: Models joint goal scoring probabilities in PyMC, correcting for low-score correlation ($\tau$). Includes squad value (Transfermarkt) and historical Elo rating covariates.
 *   **Tactical Playstyle Corners Model**: Poisson corner predictions adjusted dynamically by coach playstyle matchups (`attacking`, `balanced`, `defensive`).
-*   **Overdispersed Card Model**: Negative Binomial card regression scaled dynamically by live Elo differences and knockout stage multipliers.
+*   **Overdispersed Card Model**: Negative Binomial card regression scaled dynamically by updated Elo differences and knockout stage multipliers.
 *   **Dynamic Simulation Engine**: A parallelized Monte Carlo tournament loop simulating the 48-team, 12-group structure, 3rd place tiebreakers, and knockout stages, dynamically tracking:
     *   **Sequential FIFA Elo Updates**: Post-match rating updates ($K=50$ group, $K=60$ knockout) that dynamically shift expectations for future games.
     *   **Rest Day Disparity Penalties**: Expected goals adjustments based on the relative days of rest from the match schedule.
@@ -81,7 +81,7 @@ python src/simulation/simulator.py -n 10000
 *Use `-n 100000` or higher to increase precision. The simulator automatically parallelizes across available CPU cores.*
 
 ### 3. Generate a Model Bracket
-Generate the decision-optimized consistent bracket and output the final DataCamp-compliant prediction files:
+Generate the model's bracket and output files for this configured simulation run:
 ```bash
 python src/simulation/generate_predictions.py -n 10000
 ```
