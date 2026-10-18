@@ -1,6 +1,14 @@
-# FIFA World Cup 2026 Prediction Engine & Decision Optimizer
+# FIFA World Cup 2026: Tournament Simulation & Decision Optimization
 
-A production-grade, mathematically rigorous predictive pipeline and decision-optimization engine for the 2026 FIFA World Cup. It models joint goal distributions, corner expectations, and booking rates across the 104-match tournament, incorporating real-world dynamic variables and maximizing expected points under pool tournament scoring rules.
+A probabilistic tournament-simulation and decision-optimization project built around the 48-team, 104-match FIFA World Cup 2026 format. It models match-score distributions, auxiliary match statistics, rating updates, and tournament progression to explore how statistical assumptions affect simulated outcomes and bracket decisions.
+
+---
+
+## Project status and evaluation
+
+The FIFA World Cup 2026 concluded on **19 July 2026** ([official FIFA results](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums)). This repository should now be read as a completed-tournament modeling case study, not a live predictor for upcoming fixtures.
+
+A simulator, a generated bracket, or a runtime benchmark does not by itself demonstrate predictive accuracy. If archived pre-tournament probability outputs are available, evaluate them against observed results using appropriate metrics (such as log loss or the Brier score) and assess calibration before making claims about forecast quality.
 
 ---
 
@@ -10,7 +18,7 @@ A production-grade, mathematically rigorous predictive pipeline and decision-opt
 *   **Tactical Playstyle Corners Model**: Poisson corner predictions adjusted dynamically by coach playstyle matchups (`attacking`, `balanced`, `defensive`).
 *   **Overdispersed Card Model**: Negative Binomial card regression scaled dynamically by live Elo differences and knockout stage multipliers.
 *   **Dynamic Simulation Engine**: A parallelized Monte Carlo tournament loop simulating the 48-team, 12-group structure, 3rd place tiebreakers, and knockout stages, dynamically tracking:
-    *   **Live FIFA Elo Tracking**: Post-match rating updates ($K=50$ group, $K=60$ knockout) that dynamically shift expectations for future games.
+    *   **Sequential FIFA Elo Updates**: Post-match rating updates ($K=50$ group, $K=60$ knockout) that dynamically shift expectations for future games.
     *   **Rest Day Disparity Penalties**: Expected goals adjustments based on the relative days of rest from the match schedule.
     *   **Geodesic Travel Fatigue**: Great-circle travel distance penalties (Haversine formula) tracked as teams move between the 16 host cities.
     *   **High-Altitude Adjustments**: 12% goal expectation penalty applied at high-altitude venues (Estadio Azteca, Mexico City).
@@ -72,7 +80,7 @@ python src/simulation/simulator.py -n 10000
 ```
 *Use `-n 100000` or higher to increase precision. The simulator automatically parallelizes across available CPU cores.*
 
-### 3. Generate Final Bracket Predictions
+### 3. Generate a Model Bracket
 Generate the decision-optimized consistent bracket and output the final DataCamp-compliant prediction files:
 ```bash
 python src/simulation/generate_predictions.py -n 10000
